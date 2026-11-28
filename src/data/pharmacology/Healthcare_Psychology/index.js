@@ -1,3 +1,5 @@
+import { lessons as psychologicalDisordersInHealthcareLessons } from './PsychologicalDisordersInHealthcare.js';
+import { lessons as patientBehindTheSymptomsLessons } from './PatientBehindTheSymptoms.js';
 import { lessons as beliefsToHealthBehaviorLessons } from './BeliefsToHealthBehavior.js';
 import { lessons as personalityAndHealthLessons } from './PersonalityAndHealth.js';
 import { lessons as healthBeliefModelLessons } from './HealthBeliefModel.js';
@@ -12,6 +14,8 @@ import { lessons as psychologicalFirstAidLessons } from './PsychologicalFirstAid
 import { lessons as clinicalCommunicationFrameworksLessons } from './ClinicalCommunicationFrameworks.js';
 import { lessons as clinicalReflectiveLogLessons } from './ClinicalReflectiveLog.js';
 
+export { lessons as psychologicalDisordersInHealthcareLessons } from './PsychologicalDisordersInHealthcare.js';
+export { lessons as patientBehindTheSymptomsLessons } from './PatientBehindTheSymptoms.js';
 export { lessons as beliefsToHealthBehaviorLessons } from './BeliefsToHealthBehavior.js';
 export { lessons as personalityAndHealthLessons } from './PersonalityAndHealth.js';
 export { lessons as healthBeliefModelLessons } from './HealthBeliefModel.js';
@@ -27,6 +31,8 @@ export { lessons as clinicalCommunicationFrameworksLessons } from './ClinicalCom
 export { lessons as clinicalReflectiveLogLessons } from './ClinicalReflectiveLog.js';
 
 export const HealthcarePsychologyandcommunicationskillLessons = [
+  psychologicalDisordersInHealthcareLessons,
+  patientBehindTheSymptomsLessons,
   beliefsToHealthBehaviorLessons,
   personalityAndHealthLessons,
   healthBeliefModelLessons,

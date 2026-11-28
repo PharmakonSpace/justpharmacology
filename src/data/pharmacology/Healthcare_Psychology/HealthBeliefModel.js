@@ -9,8 +9,8 @@ export const healthBeliefModelLesson = {
   addedOrder: 15,
   categoryId: 'healthcare_psychology',
   topic: 'Healthcare Psychology',
-  title: 'Health Belief Model: From Belief to Health Behavior',
-  subtitle: 'Understanding Why People Do—or Do Not—Follow Health Recommendations',
+  title: 'Understanding the Health Belief Model: Six Drivers of Health Behavior',
+  subtitle: 'Exploring the six psychological constructs that influence health decisions',
   level: 'Beginner',
   time: '18–22 min',
   description:

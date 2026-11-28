@@ -3,13 +3,13 @@
 export const beliefsToHealthBehaviorLesson = {
   id: 'beliefs-to-health-behavior',
   isNew: true,
-  isLatest: true,
+  isLatest: false,
   badge: 'NEW LESSON',
   dateAdded: '2026-11-28',
   addedOrder: 17,
   categoryId: 'healthcare_psychology',
   topic: 'Healthcare Psychology',
-  title: 'The Health Belief Model: From Beliefs to Health Behavior',
+  title: 'From Beliefs to Health Behavior',
   subtitle:
     'Understanding why people act on—or struggle to follow—health advice',
   level: 'Beginner',

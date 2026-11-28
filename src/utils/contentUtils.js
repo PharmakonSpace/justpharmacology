@@ -701,6 +701,19 @@ export function getAllAnimations() {
       description:
         'Interactive clinical communication explorer covering Big Five dimensions, internal/powerful-others/chance locus of control, historical Type A–D limits, and person-centred dialogue.',
     },
+    {
+      type: 'psychological-disorders-in-healthcare',
+      title: 'Psychological Comorbidity & Mind–Body Clinical Simulator',
+      subtitle: 'GAD vs. Panic, MDD Overlap, Somatic/FND Spectrum & Gut–Brain Axis',
+      categoryId: 'healthcare_psychology',
+      categoryName: 'Healthcare Psychology & Communication Skills',
+      icon: '🩺🧠',
+      badge: 'NEW LESSON',
+      dateAdded: '2026-11-28T00:00:00',
+      isNew: isWithinOneMonth('2026-11-28T00:00:00'),
+      description:
+        'Interactive clinical simulator comparing anxiety/panic triage, depression in physical illness, somatic and FND care, and bidirectional HPA/gut–brain communication.',
+    },
   ];
 
   // Dynamically find any additional animation types registered in allLessons

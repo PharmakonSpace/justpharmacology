@@ -17,6 +17,7 @@ import HearingStructureAndPhysiologyAnimation from './HearingStructureAndPhysiol
 import StressAppraisalCopingAnimation from './StressAppraisalCopingAnimation';
 import HealthBeliefModelAnimation from './HealthBeliefModelAnimation';
 import PersonalityAndHealthAnimation from './PersonalityAndHealthAnimation';
+import PsychologicalDisordersInHealthcareAnimation from './PsychologicalDisordersInHealthcareAnimation';
 
 
 export default function Animation({ type }) {
@@ -97,6 +98,12 @@ export default function Animation({ type }) {
     normalizedType === 'personality'
   ) {
     return <PersonalityAndHealthAnimation />;
+  }
+  if (
+    normalizedType === 'psychological-disorders-in-healthcare' ||
+    normalizedType === 'psychological-disorders'
+  ) {
+    return <PsychologicalDisordersInHealthcareAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||
