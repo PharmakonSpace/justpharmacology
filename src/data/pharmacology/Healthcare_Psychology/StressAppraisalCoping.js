@@ -3,7 +3,7 @@
 export const stressAppraisalCopingLesson = {
   id: 'stress-appraisal-coping',
   isNew: true,
-  isLatest: true,
+  isLatest: false,
   badge: 'NEW LESSON',
   dateAdded: '2026-11-28',
   addedOrder: 14,

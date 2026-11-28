@@ -675,6 +675,19 @@ export function getAllAnimations() {
       description:
         'Interactive simulator modeling Lazarus & Folkman’s transactional stress balance, primary/secondary appraisal, problem- vs emotion-focused coping matching, hardiness 3 Cs, and clinical interventions.',
     },
+    {
+      type: 'health-belief-model',
+      title: 'Health Belief Model: Belief-to-Action Simulator',
+      subtitle: 'Six HBM Constructs, Barrier Clinic & If–Then Implementation Intentions',
+      categoryId: 'healthcare_psychology',
+      categoryName: 'Healthcare Psychology & Communication Skills',
+      icon: '🎯🛡️',
+      badge: 'NEW LESSON',
+      dateAdded: '2026-11-28T00:00:00',
+      isNew: isWithinOneMonth('2026-11-28T00:00:00'),
+      description:
+        'Interactive health behavior simulator exploring perceived susceptibility, severity, benefits, barriers, cues to action, self-efficacy, and Gollwitzer’s if–then planning.',
+    },
   ];
 
   // Dynamically find any additional animation types registered in allLessons

@@ -15,6 +15,7 @@ import ClinicalQuestioningTrapsAnimation from './ClinicalQuestioningTrapsAnimati
 import AnatomicalPositionPlanesAnimation from './AnatomicalPositionPlanesAnimation';
 import HearingStructureAndPhysiologyAnimation from './HearingStructureAndPhysiologyAnimation';
 import StressAppraisalCopingAnimation from './StressAppraisalCopingAnimation';
+import HealthBeliefModelAnimation from './HealthBeliefModelAnimation';
 
 
 export default function Animation({ type }) {
@@ -83,6 +84,12 @@ export default function Animation({ type }) {
     normalizedType === 'stress-coping'
   ) {
     return <StressAppraisalCopingAnimation />;
+  }
+  if (
+    normalizedType === 'health-belief-model' ||
+    normalizedType === 'hbm'
+  ) {
+    return <HealthBeliefModelAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||
