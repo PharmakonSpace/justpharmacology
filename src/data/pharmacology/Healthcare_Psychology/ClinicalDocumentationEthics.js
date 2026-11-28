@@ -1,9 +1,9 @@
 export const clinicalDocumentationEthicsLesson = {
   id: 'clinical-documentation-consent-and-confidentiality',
   isNew: true,
-  isLatest: true,
+  isLatest: false,
   badge: 'NEW LESSON',
-  dateAdded: '2026-11-28',
+  dateAdded: '2026-11-14',
   addedOrder: 23,
   categoryId: 'healthcare_psychology',
   topic: 'Clinical Documentation & Ethics',

@@ -22,6 +22,7 @@ import IllnessPerceptionAndPainAnimation from './IllnessPerceptionAndPainAnimati
 import HealthMotivationAndBehaviorChangeAnimation from './HealthMotivationAndBehaviorChangeAnimation';
 import MindBodyIllnessPerceptionAnimation from './MindBodyIllnessPerceptionAnimation';
 import ClinicalDocumentationEthicsAnimation from './ClinicalDocumentationEthicsAnimation';
+import TranstheoreticalModelAdherenceAnimation from './TranstheoreticalModelAdherenceAnimation';
 
 
 export default function Animation({ type }) {
@@ -134,6 +135,13 @@ export default function Animation({ type }) {
     normalizedType === 'soap-notes'
   ) {
     return <ClinicalDocumentationEthicsAnimation />;
+  }
+  if (
+    normalizedType === 'transtheoretical-model' ||
+    normalizedType === 'behaviour-change-adherence' ||
+    normalizedType === 'relapse-prevention'
+  ) {
+    return <TranstheoreticalModelAdherenceAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||

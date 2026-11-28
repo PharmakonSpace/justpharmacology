@@ -766,6 +766,19 @@ export function getAllAnimations() {
       description:
         'Interactive clinical safety workbench covering objective charting, paper/EHR error correction, informed consent & capacity, HIPAA/privacy exceptions, SOAP notes, and discharge summaries.',
     },
+    {
+      type: 'transtheoretical-model',
+      title: 'TTM Readiness, Motivational Interviewing & Relapse Prevention',
+      subtitle: 'Stages of Change, PACE & OARS, Abstinence Violation Effect & Ellis ABCDE',
+      categoryId: 'healthcare_psychology',
+      categoryName: 'Healthcare Psychology & Communication Skills',
+      icon: '🔄💬',
+      badge: 'NEW LESSON',
+      dateAdded: '2026-11-28T00:00:00',
+      isNew: isWithinOneMonth('2026-11-28T00:00:00'),
+      description:
+        'Interactive simulator matching clinical care to the five Transtheoretical Model stages, practising PACE and OARS motivational interviewing, and reframing lapses with Marlatt and Ellis ABCDE models.',
+    },
   ];
 
   // Dynamically find any additional animation types registered in allLessons

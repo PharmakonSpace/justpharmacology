@@ -3,7 +3,7 @@ const healthMotivationAndBehaviorChange = {
   isNew: true,
   isLatest: false,
   badge: 'New Lesson',
-  dateAdded: '2026-11-28',
+  dateAdded: '2026-11-15',
   addedOrder: 21,
   categoryId: 'healthcare_psychology',
   topic: 'Health Motivation and Behaviour Change',

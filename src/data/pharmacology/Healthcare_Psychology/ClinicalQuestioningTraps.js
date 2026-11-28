@@ -5,7 +5,7 @@ export const clinicalQuestioningTrapsLesson = {
   isNew: true,
   isLatest: false,
   badge: 'NEW CHAPTER',
-  dateAdded: '2026-09-16',
+  dateAdded: '2026-09-14',
   addedOrder: 10,
 
   categoryId: 'healthcare_psychology',

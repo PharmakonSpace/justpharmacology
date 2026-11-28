@@ -5,7 +5,7 @@ export const psychologicalDisordersInHealthcare = {
   isNew: true,
   isLatest: false,
   badge: 'NEW LESSON',
-  dateAdded: '2026-11-28',
+  dateAdded: '2026-11-14',
   addedOrder: 19,
   categoryId: 'healthcare_psychology',
   topic: 'Healthcare Psychology',
