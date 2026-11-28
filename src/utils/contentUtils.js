@@ -727,6 +727,19 @@ export function getAllAnimations() {
       description:
         'Interactive simulator demonstrating spinal dorsal horn Gate Control modulation, Leventhal’s five illness perception dimensions, catastrophizing coaching, and fear-avoidance recovery.',
     },
+    {
+      type: 'health-motivation-and-behavior-change',
+      title: 'Health Motivation & Intention–Action Simulator',
+      subtitle: 'Maslow, Self-Determination Theory, Self-Efficacy, PMT, HAPA & If–Then Plans',
+      categoryId: 'healthcare_psychology',
+      categoryName: 'Healthcare Psychology & Communication Skills',
+      icon: '🚀🎯',
+      badge: 'NEW LESSON',
+      dateAdded: '2026-11-28T00:00:00',
+      isNew: isWithinOneMonth('2026-11-28T00:00:00'),
+      description:
+        'Interactive simulator exploring basic needs, intrinsic motivation, Bandura’s self-efficacy sources, threat vs. coping appraisal, HAPA stages, and if–then implementation intentions.',
+    },
   ];
 
   // Dynamically find any additional animation types registered in allLessons

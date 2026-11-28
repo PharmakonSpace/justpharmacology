@@ -3,7 +3,7 @@
 export const illnessPerceptionAndPain = {
   id: 'illness-perception-and-pain',
   isNew: true,
-  isLatest: true,
+  isLatest: false,
   badge: 'NEW LESSON',
   dateAdded: '2026-11-28',
   addedOrder: 20,

@@ -19,6 +19,7 @@ import HealthBeliefModelAnimation from './HealthBeliefModelAnimation';
 import PersonalityAndHealthAnimation from './PersonalityAndHealthAnimation';
 import PsychologicalDisordersInHealthcareAnimation from './PsychologicalDisordersInHealthcareAnimation';
 import IllnessPerceptionAndPainAnimation from './IllnessPerceptionAndPainAnimation';
+import HealthMotivationAndBehaviorChangeAnimation from './HealthMotivationAndBehaviorChangeAnimation';
 
 
 export default function Animation({ type }) {
@@ -112,6 +113,12 @@ export default function Animation({ type }) {
     normalizedType === 'gate-control'
   ) {
     return <IllnessPerceptionAndPainAnimation />;
+  }
+  if (
+    normalizedType === 'health-motivation-and-behavior-change' ||
+    normalizedType === 'health-motivation'
+  ) {
+    return <HealthMotivationAndBehaviorChangeAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||

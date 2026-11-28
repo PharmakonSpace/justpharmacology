@@ -1812,46 +1812,93 @@ function Lesson() {
                       </div>
 
                       <div style={{ padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: '8px', flex: 1, background: '#fafafa' }}>
-                        {safeArray(fw.items).map((item, itemIdx) => (
-                          <div
-                            key={itemIdx}
-                            style={{
-                              display: 'flex',
-                              alignItems: 'center',
-                              gap: '10px',
-                              padding: '8px 12px',
-                              background: '#ffffff',
-                              border: '1px solid #e2e8f0',
-                              borderRadius: '8px',
-                              fontSize: '12.5px',
-                              boxShadow: '0 1px 2px rgba(0,0,0,0.02)',
-                            }}
-                          >
-                            <span
-                              style={{
-                                display: 'inline-flex',
-                                alignItems: 'center',
-                                justifyContent: 'center',
-                                padding: '3px 9px',
-                                borderRadius: '6px',
-                                background: theme.badgeBg,
-                                color: theme.badgeText,
-                                border: `1px solid ${theme.border}`,
-                                fontWeight: '800',
-                                fontSize: '11px',
-                                letterSpacing: '0.03em',
-                                whiteSpace: 'nowrap',
-                                minWidth: '32px',
-                                flexShrink: 0,
-                              }}
-                            >
-                              {item.init || item.title}
-                            </span>
-                            <span style={{ color: '#334155', fontWeight: '500', lineHeight: 1.4 }}>
-                              {item.label || item.description}
-                            </span>
-                          </div>
-                        ))}
+                        {safeArray(fw.items).length > 0
+                          ? safeArray(fw.items).map((item, itemIdx) => (
+                              <div
+                                key={itemIdx}
+                                style={{
+                                  display: 'flex',
+                                  alignItems: 'center',
+                                  gap: '10px',
+                                  padding: '8px 12px',
+                                  background: '#ffffff',
+                                  border: '1px solid #e2e8f0',
+                                  borderRadius: '8px',
+                                  fontSize: '12.5px',
+                                  boxShadow: '0 1px 2px rgba(0,0,0,0.02)',
+                                }}
+                              >
+                                <span
+                                  style={{
+                                    display: 'inline-flex',
+                                    alignItems: 'center',
+                                    justifyContent: 'center',
+                                    padding: '3px 9px',
+                                    borderRadius: '6px',
+                                    background: theme.badgeBg,
+                                    color: theme.badgeText,
+                                    border: `1px solid ${theme.border}`,
+                                    fontWeight: '800',
+                                    fontSize: '11px',
+                                    letterSpacing: '0.03em',
+                                    whiteSpace: 'nowrap',
+                                    minWidth: '32px',
+                                    flexShrink: 0,
+                                  }}
+                                >
+                                  {item.init || item.title}
+                                </span>
+                                <span style={{ color: '#334155', fontWeight: '500', lineHeight: 1.4 }}>
+                                  {item.label || item.description}
+                                </span>
+                              </div>
+                            ))
+                          : safeArray(fw.points).map((point, ptIdx) => {
+                              const colonIdx = typeof point === 'string' ? point.indexOf(':') : -1;
+                              const hasLabel = colonIdx > 0 && colonIdx < 42;
+                              const badgeText = hasLabel ? point.slice(0, colonIdx).trim() : `${ptIdx + 1}`;
+                              const bodyText = hasLabel ? point.slice(colonIdx + 1).trim() : point;
+                              return (
+                                <div
+                                  key={ptIdx}
+                                  style={{
+                                    display: 'flex',
+                                    alignItems: 'center',
+                                    gap: '10px',
+                                    padding: '8px 12px',
+                                    background: '#ffffff',
+                                    border: '1px solid #e2e8f0',
+                                    borderRadius: '8px',
+                                    fontSize: '12.5px',
+                                    boxShadow: '0 1px 2px rgba(0,0,0,0.02)',
+                                  }}
+                                >
+                                  <span
+                                    style={{
+                                      display: 'inline-flex',
+                                      alignItems: 'center',
+                                      justifyContent: 'center',
+                                      padding: '3px 9px',
+                                      borderRadius: '6px',
+                                      background: theme.badgeBg,
+                                      color: theme.badgeText,
+                                      border: `1px solid ${theme.border}`,
+                                      fontWeight: '800',
+                                      fontSize: '11px',
+                                      letterSpacing: '0.03em',
+                                      whiteSpace: 'nowrap',
+                                      minWidth: '32px',
+                                      flexShrink: 0,
+                                    }}
+                                  >
+                                    {badgeText}
+                                  </span>
+                                  <span style={{ color: '#334155', fontWeight: '500', lineHeight: 1.4 }}>
+                                    {bodyText}
+                                  </span>
+                                </div>
+                              );
+                            })}
                       </div>
                     </div>
                   );
