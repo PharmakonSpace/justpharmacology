@@ -3,7 +3,7 @@
 export const psychologicalDisordersInHealthcare = {
   id: 'psychological-disorders-in-healthcare',
   isNew: true,
-  isLatest: true,
+  isLatest: false,
   badge: 'NEW LESSON',
   dateAdded: '2026-11-28',
   addedOrder: 19,

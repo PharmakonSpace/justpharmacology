@@ -18,6 +18,7 @@ import StressAppraisalCopingAnimation from './StressAppraisalCopingAnimation';
 import HealthBeliefModelAnimation from './HealthBeliefModelAnimation';
 import PersonalityAndHealthAnimation from './PersonalityAndHealthAnimation';
 import PsychologicalDisordersInHealthcareAnimation from './PsychologicalDisordersInHealthcareAnimation';
+import IllnessPerceptionAndPainAnimation from './IllnessPerceptionAndPainAnimation';
 
 
 export default function Animation({ type }) {
@@ -104,6 +105,13 @@ export default function Animation({ type }) {
     normalizedType === 'psychological-disorders'
   ) {
     return <PsychologicalDisordersInHealthcareAnimation />;
+  }
+  if (
+    normalizedType === 'illness-perception-and-pain' ||
+    normalizedType === 'pain-psychology' ||
+    normalizedType === 'gate-control'
+  ) {
+    return <IllnessPerceptionAndPainAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||
