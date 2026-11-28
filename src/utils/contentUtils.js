@@ -753,6 +753,19 @@ export function getAllAnimations() {
       description:
         'Interactive explorer demonstrating psychophysiological vs. behavioural mind–body pathways, emotion theories, Leventhal illness coherence, and NURSE communication.',
     },
+    {
+      type: 'clinical-documentation-and-ethics',
+      title: 'Clinical Documentation, Consent & SOAP Workbench',
+      subtitle: 'Bias-Free Charting, Informed Consent & Capacity, Privacy & Safe Discharge',
+      categoryId: 'healthcare_psychology',
+      categoryName: 'Healthcare Psychology & Communication Skills',
+      icon: '📋⚖️',
+      badge: 'NEW LESSON',
+      dateAdded: '2026-11-28T00:00:00',
+      isNew: isWithinOneMonth('2026-11-28T00:00:00'),
+      description:
+        'Interactive clinical safety workbench covering objective charting, paper/EHR error correction, informed consent & capacity, HIPAA/privacy exceptions, SOAP notes, and discharge summaries.',
+    },
   ];
 
   // Dynamically find any additional animation types registered in allLessons

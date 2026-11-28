@@ -3,7 +3,7 @@
 export const mindBodyIllnessPerceptionLesson = {
   id: 'mind-body-connection-and-illness-perception',
   isNew: true,
-  isLatest: true,
+  isLatest: false,
   badge: 'NEW LESSON',
   dateAdded: '2026-11-28',
   addedOrder: 22,

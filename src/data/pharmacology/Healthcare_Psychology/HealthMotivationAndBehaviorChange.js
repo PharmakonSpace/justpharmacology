@@ -654,8 +654,8 @@ Sustainable health behaviour change happens when psychological insight meets pra
 export const lessons = [healthMotivationAndBehaviorChange];
 
 export const topic = {
-  id: 'health-motivation-and-behavior-change',
-  title: 'Health Motivation and Behaviour Change'
+  id: 'healthcare_psychology',
+  title: 'Healthcare Psychology'
 };
 
 export default healthMotivationAndBehaviorChange;

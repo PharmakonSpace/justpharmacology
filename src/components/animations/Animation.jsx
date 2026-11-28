@@ -21,6 +21,7 @@ import PsychologicalDisordersInHealthcareAnimation from './PsychologicalDisorder
 import IllnessPerceptionAndPainAnimation from './IllnessPerceptionAndPainAnimation';
 import HealthMotivationAndBehaviorChangeAnimation from './HealthMotivationAndBehaviorChangeAnimation';
 import MindBodyIllnessPerceptionAnimation from './MindBodyIllnessPerceptionAnimation';
+import ClinicalDocumentationEthicsAnimation from './ClinicalDocumentationEthicsAnimation';
 
 
 export default function Animation({ type }) {
@@ -126,6 +127,13 @@ export default function Animation({ type }) {
     normalizedType === 'mind-body-map'
   ) {
     return <MindBodyIllnessPerceptionAnimation />;
+  }
+  if (
+    normalizedType === 'clinical-documentation-and-ethics' ||
+    normalizedType === 'clinical-documentation' ||
+    normalizedType === 'soap-notes'
+  ) {
+    return <ClinicalDocumentationEthicsAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||
