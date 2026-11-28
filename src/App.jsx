@@ -1801,11 +1801,11 @@ function Lesson() {
                         </span>
                         <div style={{ flex: 1 }}>
                           <div style={{ fontWeight: '800', fontSize: '13.5px', color: '#0f172a', lineHeight: 1.3 }}>
-                            {fw.name}
+                            {fw.name || fw.title}
                           </div>
-                          {fw.context && (
+                          {(fw.context || fw.description) && (
                             <div style={{ fontSize: '11.5px', color: '#64748b', marginTop: '3px', lineHeight: 1.4 }}>
-                              {fw.context}
+                              {fw.context || fw.description}
                             </div>
                           )}
                         </div>
@@ -1845,10 +1845,10 @@ function Lesson() {
                                 flexShrink: 0,
                               }}
                             >
-                              {item.init}
+                              {item.init || item.title}
                             </span>
                             <span style={{ color: '#334155', fontWeight: '500', lineHeight: 1.4 }}>
-                              {item.label}
+                              {item.label || item.description}
                             </span>
                           </div>
                         ))}
