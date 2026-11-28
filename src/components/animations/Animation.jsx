@@ -16,6 +16,7 @@ import AnatomicalPositionPlanesAnimation from './AnatomicalPositionPlanesAnimati
 import HearingStructureAndPhysiologyAnimation from './HearingStructureAndPhysiologyAnimation';
 import StressAppraisalCopingAnimation from './StressAppraisalCopingAnimation';
 import HealthBeliefModelAnimation from './HealthBeliefModelAnimation';
+import PersonalityAndHealthAnimation from './PersonalityAndHealthAnimation';
 
 
 export default function Animation({ type }) {
@@ -90,6 +91,12 @@ export default function Animation({ type }) {
     normalizedType === 'hbm'
   ) {
     return <HealthBeliefModelAnimation />;
+  }
+  if (
+    normalizedType === 'personality-and-health' ||
+    normalizedType === 'personality'
+  ) {
+    return <PersonalityAndHealthAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||

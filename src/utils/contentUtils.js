@@ -688,6 +688,19 @@ export function getAllAnimations() {
       description:
         'Interactive health behavior simulator exploring perceived susceptibility, severity, benefits, barriers, cues to action, self-efficacy, and Gollwitzer’s if–then planning.',
     },
+    {
+      type: 'personality-and-health',
+      title: 'Personality, Health Beliefs & Person-Centred Care Explorer',
+      subtitle: 'Big Five (OCEAN), Health Locus of Control, Type A–D Nuances & Rogers’ Core Conditions',
+      categoryId: 'healthcare_psychology',
+      categoryName: 'Healthcare Psychology & Communication Skills',
+      icon: '🧩🤝',
+      badge: 'NEW LESSON',
+      dateAdded: '2026-11-28T00:00:00',
+      isNew: isWithinOneMonth('2026-11-28T00:00:00'),
+      description:
+        'Interactive clinical communication explorer covering Big Five dimensions, internal/powerful-others/chance locus of control, historical Type A–D limits, and person-centred dialogue.',
+    },
   ];
 
   // Dynamically find any additional animation types registered in allLessons

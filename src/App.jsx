@@ -110,6 +110,9 @@ function getLessonStepSections(lesson) {
       } else if (key === 'healthBeliefSteps') {
         title = 'Eight-Stage Health Belief to Action Sequence';
         icon = '🎯';
+      } else if (key === 'personalitySteps') {
+        title = 'Eight-Stage Personality-Informed & Person-Centred Care Sequence';
+        icon = '🧩';
       } else if (key === 'biopsychosocialSteps') {
         title =
           lesson.id === 'carl-rogers-client-centered-therapy'

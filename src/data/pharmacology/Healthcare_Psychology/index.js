@@ -1,3 +1,4 @@
+import { lessons as personalityAndHealthLessons } from './PersonalityAndHealth.js';
 import { lessons as healthBeliefModelLessons } from './HealthBeliefModel.js';
 import { lessons as stressAppraisalCopingLessons } from './StressAppraisalCoping.js';
 import { lessons as clinicalQuestioningTrapsLessons } from './ClinicalQuestioningTraps.js';
@@ -10,6 +11,7 @@ import { lessons as psychologicalFirstAidLessons } from './PsychologicalFirstAid
 import { lessons as clinicalCommunicationFrameworksLessons } from './ClinicalCommunicationFrameworks.js';
 import { lessons as clinicalReflectiveLogLessons } from './ClinicalReflectiveLog.js';
 
+export { lessons as personalityAndHealthLessons } from './PersonalityAndHealth.js';
 export { lessons as healthBeliefModelLessons } from './HealthBeliefModel.js';
 export { lessons as stressAppraisalCopingLessons } from './StressAppraisalCoping.js';
 export { lessons as clinicalQuestioningTrapsLessons } from './ClinicalQuestioningTraps.js';
@@ -23,6 +25,7 @@ export { lessons as clinicalCommunicationFrameworksLessons } from './ClinicalCom
 export { lessons as clinicalReflectiveLogLessons } from './ClinicalReflectiveLog.js';
 
 export const HealthcarePsychologyandcommunicationskillLessons = [
+  personalityAndHealthLessons,
   healthBeliefModelLessons,
   stressAppraisalCopingLessons,
   clinicalQuestioningTrapsLessons,
