@@ -8,12 +8,11 @@ const healthMotivationAndBehaviorChange = {
   categoryId: 'healthcare_psychology',
   topic: 'Health Motivation and Behaviour Change',
   title: 'Psychology of Health Motivation: From Intention to Action',
-  subtitle:
-    'Master five core psychological models explaining health motivation, self-efficacy, fear appeals, and how to bridge the intention–behaviour gap',
+  subtitle: 'Understand five major psychological theories explaining health motivation, self-efficacy, fear, and the intention–behaviour gap',
   level: 'Intermediate',
   time: '20–25 min',
   description:
-    'Why do patients fail to follow treatment plans even when they know the risks? Explore how basic human needs, intrinsic motivation, self-efficacy, threat appraisal, and if–then action planning drive real-world clinical behaviour change.',
+    'Explore why people sometimes fail to adopt healthy behaviours despite knowing their benefits. Learn how basic needs, intrinsic motivation, self-efficacy, protection motivation, and action planning influence health-related decisions and long-term behaviour change.',
 
   video: {
     youtubeId: 'f20VY-rPXBU',
@@ -22,98 +21,98 @@ const healthMotivationAndBehaviorChange = {
 
   steps: [
     {
-      title: '1. Foundations of Health Motivation',
+      title: '🏔️ Foundations of Health Motivation',
       description:
-        'See how physiological, safety, and social needs determine whether a patient can prioritise health.'
+        'Understand how basic physiological, safety, belonging, and psychological needs may influence an individual’s ability to prioritise health.'
     },
     {
-      title: '2. Finding Intrinsic Drive (SDT)',
+      title: '🔥 Finding Intrinsic Motivation',
       description:
-        'Learn how Autonomy, Competence, and Relatedness transform forced compliance into lasting motivation.'
+        'Explore Self-Determination Theory and the importance of autonomy, competence, and relatedness in sustaining healthy behaviour.'
     },
     {
-      title: '3. Building Self-Efficacy',
+      title: '💪 Building Self-Efficacy',
       description:
-        'Discover Bandura’s four confidence-building pillars that help patients initiate habits and recover from setbacks.'
+        'Understand how confidence in one’s ability to perform a behaviour influences initiation, persistence, and recovery after setbacks.'
     },
     {
-      title: '4. Fear & Protection Motivation',
+      title: '🛡️ Understanding Fear and Health Decisions',
       description:
-        'Understand when health warnings motivate protective action—and when fear backfires into denial.'
+        'Explore Protection Motivation Theory and how threat appraisal and coping appraisal influence protective health behaviour.'
     },
     {
-      title: '5. Bridging the Intention–Behaviour Gap',
+      title: '🌉 Bridging the Intention–Behaviour Gap',
       description:
-        'Apply HAPA phases and Gollwitzer’s If–Then implementation intentions to turn plans into daily habits.'
+        'Learn how the Health Action Process Approach, action planning, coping planning, and implementation intentions help convert intentions into action.'
     }
   ],
 
   frameworks: [
     {
-      title: 'Maslow’s Hierarchy of Needs',
+      title: '🏔️ Maslow’s Hierarchy of Needs',
       description:
-        'Explains why unmet survival, financial, or safety needs often block a patient from focusing on preventive healthcare.',
+        'A framework describing different categories of human needs, from basic survival needs to higher psychological needs.',
       points: [
         'Physiological needs: Food, water, sleep, and shelter.',
-        'Safety needs: Financial stability, safe housing, and healthcare access.',
-        'Love and belonging: Family support, relationships, and community.',
-        'Esteem needs: Self-confidence, independence, and recognition.',
-        'Self-actualisation: Personal growth and long-term life goals.'
+        'Safety needs: Security, protection, and stability.',
+        'Love and belonging: Relationships, connection, and social support.',
+        'Esteem needs: Confidence, achievement, and recognition.',
+        'Self-actualisation: Personal growth and fulfilment.'
       ]
     },
     {
-      title: 'Self-Determination Theory (SDT)',
+      title: '🔥 Self-Determination Theory (SDT)',
       description:
-        'Deci and Ryan’s framework showing that sustainable health habits depend on satisfying three psychological needs.',
+        'Deci and Ryan’s theory explains how the quality of motivation is influenced by the satisfaction of three basic psychological needs.',
       points: [
-        'Autonomy: Feeling the health choice is self-directed, not forced.',
-        'Competence: Having the practical skills and confidence to execute the task.',
-        'Relatedness: Feeling respected, heard, and supported by clinicians and family.'
+        'Autonomy: Feeling that behaviour is personally chosen.',
+        'Competence: Feeling capable of performing the behaviour.',
+        'Relatedness: Feeling respected, understood, and connected to others.'
       ]
     },
     {
-      title: 'Bandura’s Self-Efficacy Theory',
+      title: '💪 Bandura’s Self-Efficacy Theory',
       description:
-        'Task-specific confidence in one’s ability to execute a health behaviour—built through four key sources.',
+        'Self-efficacy refers to a person’s belief in their ability to perform a particular behaviour or achieve a specific outcome.',
       points: [
-        'Mastery experiences: Direct success through guided practice (strongest source).',
-        'Vicarious experiences: Watching peers or role models succeed.',
-        'Verbal persuasion: Credible encouragement and specific feedback.',
-        'Physiological & emotional states: Interpreting bodily cues (e.g., normal heart rate vs. panic).'
+        'Mastery experiences: Learning through successful practice.',
+        'Vicarious experiences: Observing others perform successfully.',
+        'Verbal persuasion: Receiving credible encouragement and feedback.',
+        'Physiological and emotional states: Interpreting bodily sensations and emotional responses.'
       ]
     },
     {
-      title: 'Protection Motivation Theory (PMT)',
+      title: '🛡️ Protection Motivation Theory (PMT)',
       description:
-        'Ronald Rogers’ model explaining how people weigh health threats against their ability to cope.',
+        'Explains how people evaluate health threats and their ability to cope with them.',
       points: [
-        'Threat appraisal: Perceived severity + perceived personal vulnerability.',
-        'Coping appraisal: Response efficacy + self-efficacy minus response costs.',
-        'Adaptive response: Adopting protective action (high threat + high coping).',
-        'Maladaptive response: Denial or avoidance (high threat + low coping).'
+        'Threat appraisal: Perceived severity and vulnerability.',
+        'Coping appraisal: Response efficacy, self-efficacy, and response costs.',
+        'Adaptive response: Taking protective action.',
+        'Maladaptive response: Avoidance, denial, or other responses that fail to address the threat.'
       ]
     },
     {
-      title: 'Health Action Process Approach (HAPA)',
+      title: '🧭 Health Action Process Approach (HAPA)',
       description:
-        'Ralph Schwarzer’s two-stage bridge connecting intention formation to real-world execution.',
+        'Ralph Schwarzer’s framework explains the transition from motivation to actual health behaviour.',
       points: [
-        'Motivational phase: Risk perception, outcome expectancies, and action self-efficacy.',
-        'Volitional phase: Translating intention into action and maintaining it.',
-        'Action planning: Defining exact what, when, where, and how.',
-        'Coping planning: Pre-planning solutions for predictable barriers.',
-        'Action control & recovery: Self-monitoring and bouncing back after lapses.'
+        'Motivational phase: Developing an intention to change.',
+        'Volitional phase: Translating intention into action.',
+        'Action planning: Deciding when, where, and how to act.',
+        'Coping planning: Preparing for obstacles.',
+        'Action control and maintenance: Monitoring behaviour and managing setbacks.'
       ]
     },
     {
-      title: 'Implementation Intentions',
+      title: '⚡ Implementation Intentions',
       description:
-        'Peter Gollwitzer’s If–Then planning tool that automates behaviour by linking a daily cue to a specific action.',
+        'Peter Gollwitzer’s if–then planning strategy links a specific situational cue to a planned behaviour.',
       points: [
-        'Identify a reliable daily situational cue.',
-        'Define the exact target health action.',
-        'Formulate an explicit "If [Cue], then I will [Action]" rule.',
-        'Repeat consistently until the cue triggers the habit automatically.'
+        'Identify a relevant cue.',
+        'Specify the desired behaviour.',
+        'Create an if–then statement.',
+        'Practise the behaviour when the cue occurs.'
       ]
     }
   ],
@@ -121,307 +120,527 @@ const healthMotivationAndBehaviorChange = {
   sections: [
     {
       id: 'introduction',
-      heading: '1. Introduction: Why Knowing Is Not Enough',
+      heading: '🤔 Why Knowing Is Not Enough',
       content: `
-In clinical practice, knowledge rarely equals action. Patients routinely understand what harms or helps their health yet struggle to stay consistent:
+👋 Meet Ravi.
 
-- Knowing regular exercise prevents cardiovascular disease, yet remaining sedentary.
-- Understanding balanced nutrition, yet defaulting to ultra-processed meals.
-- Knowing prescribed antihypertensives prevent stroke, yet skipping daily doses.
-- Recognising the value of cancer screening, yet postponing appointments indefinitely.
+Ravi is 52 and has type 2 diabetes. He knows he should take his medicine, walk daily and eat balanced meals. Yet most weeks, it does not happen.
 
-Why does this disconnect happen? Health behaviour is shaped by a dynamic interplay of psychological, social, and environmental forces:
+Is Ravi lazy? Is he missing information? Or is something else going on? You will follow his story through this lesson.
 
-- Quality of motivation (internal desire vs. external pressure).
-- Task-specific confidence and technical skill.
-- Emotional reactions such as fear, overwhelm, or denial.
-- Social support, finances, and living conditions.
-- Environmental cues and daily routines.
+🔍 Does this sound familiar?
 
-💡 CORE PRINCIPLE: Information alone does not change behaviour. Lasting change requires motivation, confidence, opportunity, and a concrete plan of action.
+- 🏃 Exercise: "I know it helps me, but I stay inactive."
+
+- 🥗 Food: "I understand a balanced diet, but I often choose unhealthy options."
+
+- 💊 Medicine: "I know I need it, but I miss doses."
+
+- 🩺 Screening: "I know it matters, but I keep postponing it."
+
+🧩 Behaviour is a puzzle with many pieces
+
+- ❤️ Motivation: Do I want to do it?
+
+- 💭 Beliefs: Do I think it will help?
+
+- 💪 Confidence: Do I believe I can do it?
+
+- 😟 Emotions: How do I feel about it?
+
+- 👨‍👩‍👧 Surroundings: Do the people and places around me support it?
+
+- 💰 Resources: Can I access and afford it?
+
+- 🔁 Habits: Does it fit my daily routine?
+
+💡 Big idea: Knowing what is healthy does not guarantee the motivation, confidence, opportunity or practical plan needed to do it.
       `
     },
     {
       id: 'maslow',
-      heading: '2. Maslow’s Hierarchy of Needs: Foundations of Health Motivation',
+      heading: '🏔️ Maslow’s Hierarchy: Needs Come First',
       content: `
-Proposed by Abraham Maslow in the 1940s, this pyramid illustrates how foundational human needs shape what a person can prioritise at any given moment.
+Abraham Maslow proposed the hierarchy of needs in the 1940s to explain human motivation. Picture a mountain with five levels, starting at the base.
 
-🔺 THE FIVE LEVELS OF HUMAN NEEDS:
+⛰️ Climb the five levels
 
-- 1. Physiological Needs: Basic survival essentials—food, clean water, sleep, breathing, and shelter.
-- 2. Safety Needs: Physical security, stable housing, financial stability, and reliable access to healthcare.
-- 3. Love & Belonging: Supportive family bonds, friendships, and community connection.
-- 4. Esteem Needs: Self-respect, independence, personal achievement, and recognition.
-- 5. Self-Actualisation: Fulfilling personal potential and pursuing meaningful long-term goals.
+- 5️⃣ Self-actualisation: Personal growth, meaningful goals and fulfilment.
 
-🩺 CLINICAL CASE SPOTLIGHT: Social Determinants of Health
-Imagine a patient with Type 2 Diabetes who repeatedly misses follow-ups and eats cheap, high-carbohydrate foods. Before labelling them "non-compliant," examine their baseline needs:
+- 4️⃣ Esteem: Confidence, independence, achievement and respect.
 
-- Food insecurity or inability to afford fresh produce.
-- Unstable shift work or housing stress.
-- Lack of family support or childcare.
+- 3️⃣ Love and belonging: Family, friendship and social support.
 
-When physiological and safety needs are threatened, preventive health drops to the bottom of a patient's priority list. Effective care addresses practical barriers alongside medical advice.
+- 2️⃣ Safety: Secure housing, money, physical safety and healthcare access.
 
-⚠️ EXAM NOTE: Maslow’s hierarchy is a flexible clinical guide, not a rigid ladder—people often pursue multiple needs simultaneously across different cultures.
+- 1️⃣ Physiological: Food, water, sleep, breathing and other basic physical requirements.
+
+🧠 Memory trick (bottom to top): "Please Save Lunch for Every Student" gives you Physiological, Safety, Love, Esteem and Self-actualisation.
+
+🏥 Back to Ravi
+
+Ravi is advised to follow a strict diet plan, but he struggles. The reason may not be a lack of knowledge. He could be facing any of these barriers.
+
+- 🍚 Food insecurity: Not having reliable access to enough food.
+
+- 💸 Money problems: Healthy options may feel out of reach.
+
+- 🏚️ Unstable housing: Daily survival takes priority.
+
+- 🛒 Limited access: Healthy food is hard to find nearby.
+
+- 🙍 Little support: No one helps him stay on track.
+
+These conditions are linked to the social determinants of health. Advice alone may be insufficient, so healthcare professionals should explore living conditions and practical barriers.
+
+⚠️ Keep in mind: The hierarchy is a theory, not a fixed ladder. People may pursue several needs at the same time, and culture and circumstances shape priorities.
+
+✏️ Quick check: A patient skips clinic visits because he cannot afford transport. Which level is most relevant?
+
+✅ Answer: Safety needs, which include financial security and access to healthcare.
       `
     },
     {
       id: 'self-determination',
-      heading: '3. Self-Determination Theory: Finding Your Inner Drive',
+      heading: '🔥 Self-Determination Theory: Find Your Inner Drive',
       content: `
-Developed by Edward Deci and Richard Ryan, Self-Determination Theory (SDT) focuses on the quality of motivation rather than just its quantity.
+Edward Deci and Richard Ryan developed Self-Determination Theory (SDT). It asks an important question: not just how much motivation you have, but what kind.
 
-⚖️ EXTRINSIC VS. INTRINSIC MOTIVATION:
+⚖️ Three flavours of motivation
 
-- Extrinsic Motivation (External Pressure): Acting to earn rewards, please a doctor, or avoid criticism. Useful for starting a habit, but fades quickly once supervision stops.
-- Intrinsic Motivation (Inner Enjoyment): Acting because the activity feels inherently rewarding—such as walking outdoors because it relieves stress.
-- Autonomous Extrinsic Motivation (The Clinical Sweet Spot): A patient may not "enjoy" taking daily insulin, but personally values staying healthy for their children—making the habit self-endorsed and durable.
+- 📢 Controlled extrinsic: "I take my medicine because my doctor insists."
 
-🔑 THE 3 PSYCHOLOGICAL NEEDS IN SDT (Memory Hook: A-C-R):
+- 🌱 Autonomous extrinsic: "I do not enjoy it, but I value what it does for my health."
 
-- Autonomy (Choice & Control): Feeling ownership over decisions. Example: Co-designing a realistic walking schedule with the patient rather than issuing strict orders.
-- Competence (Skill & Mastery): Feeling capable of succeeding. Example: Teaching proper inhaler technique and letting the patient demonstrate it back.
-- Relatedness (Trust & Connection): Feeling genuinely heard and respected by the clinician without judgment.
+- 😄 Intrinsic: "I walk because I love being outdoors."
 
-🩺 CLINICAL TAKEAWAY: Shift from telling patients what they "must" do to helping them connect treatment with their own personal values.
+Extrinsic motivation means acting for an outside outcome, such as a reward or avoiding criticism. It can help you get started. However, behaviour driven only by pressure may fade when the pressure disappears.
+
+Intrinsic motivation means the activity itself is interesting, enjoyable or satisfying.
+
+💡 Remember: A health behaviour does not need to be fun to last. Personally valuing it can also keep you going.
+
+🔑 The three basic needs
+
+- 🕹️ Autonomy: "I choose this." A professional discusses exercise options and the patient helps pick a realistic plan.
+
+- 🛠️ Competence: "I can do this." A nurse demonstrates inhaler technique and the patient practises until confident.
+
+- 🤝 Relatedness: "I am not alone." A professional listens carefully and shows empathy and respect.
+
+🧠 Memory trick: Think "ARC" for Autonomy, Relatedness and Competence.
+
+🏥 How professionals can help Ravi
+
+- 🔀 Offer choices: Let him help decide the plan.
+
+- 💬 Explain why: Share the reasons behind treatment.
+
+- 🎯 Set realistic goals: Start with steps he can manage.
+
+- 🧰 Build skills: Teach and practise together.
+
+- 👂 Listen: Take his concerns seriously.
+
+🌟 Goal: Move beyond telling patients what to do, and help them understand and personally value their health behaviours.
       `
     },
     {
       id: 'self-efficacy',
-      heading: '4. Bandura’s Social Cognitive Theory and Self-Efficacy',
+      heading: '💪 Self-Efficacy: The "I Can Do It" Factor',
       content: `
-Albert Bandura defined self-efficacy as a person’s belief in their capability to execute a specific behaviour under challenging conditions.
+Albert Bandura introduced self-efficacy as a key part of Social Cognitive Theory.
 
-Crucially, self-efficacy is task-specific: a patient may feel highly confident taking oral tablets yet completely overwhelmed by checking blood glucose or using an inhaler. High self-efficacy determines whether a patient starts a habit, how much effort they invest, and whether they bounce back after a slip.
+💡 Definition: Self-efficacy is your belief in your ability to organise and carry out the actions needed to manage a particular situation.
 
-🏗️ BANDURA’S 4 SOURCES OF SELF-EFFICACY:
+It is task-specific. You may feel confident about managing your diet but unsure about exercising regularly.
 
-- 1. Mastery Experiences (Strongest Source): Direct personal success. Example: An asthma patient successfully uses a spacer device in front of a nurse and feels immediate confidence.
-- 2. Vicarious Experiences (Role Modelling): Watching someone similar succeed. Example: A newly diagnosed diabetic watches a peer demonstrate painless insulin pen injection.
-- 3. Verbal Persuasion (Credible Coaching): Specific, realistic encouragement from a trusted clinician ("Your inhaler technique was spot-on today").
-- 4. Physiological & Emotional States: Helping patients reinterpret normal bodily sensations—such as explaining that a faster heartbeat during brisk walking is normal exertion, not danger.
+🚦 What it influences
 
-💡 CLINICAL INSIGHT: Self-efficacy is one of the strongest predictors of adherence, though it still works alongside financial access, social support, and illness severity.
+- ▶️ Starting: Will I try?
+
+- ⚡ Effort: How hard will I work?
+
+- ⏳ Persistence: How long will I continue when it gets difficult?
+
+- 🔄 Setbacks: How will I respond, and will I try again?
+
+🫁 Mini case: A patient with asthma knows inhaled medicine is important but is unsure how to use the inhaler. Even with high motivation, this doubt can interfere with correct use. Demonstration, supervised practice and constructive feedback can help.
+
+🌟 Bandura’s four sources of confidence
+
+- 🏆 Mastery experiences: "I did it!" A patient practises and correctly demonstrates inhaler technique. This is an important source of confidence.
+
+- 👀 Vicarious experiences: "They did it, so maybe I can." A newly diagnosed patient watches another patient use an insulin pen.
+
+- 🗣️ Verbal persuasion: "Someone I trust says I can." A professional says, "You performed the technique correctly today. Continue practising this way."
+
+- 💓 Physical and emotional states: "What is my body telling me?" A person may read mild nervousness during exercise as proof of inability.
+
+A professional can explain that mild nervousness or a faster heart rate may occur during activity, while also teaching which symptoms need medical assessment.
+
+🩺 Where it is used
+
+- 🩸 Long-term care: Diabetes self-management and rehabilitation.
+
+- 💊 Treatment skills: Medicine administration and inhaler technique.
+
+- 🌿 Lifestyle change: Stopping smoking, physical activity and diet.
+
+⚠️ Keep in mind: Self-efficacy is an important predictor, but not the only one. Motivation, access, money, illness severity, social support and environmental barriers also matter.
+
+✏️ Quick check: Ravi watches a neighbour check his blood glucose and thinks, "I can do that too." Which source is this?
+
+✅ Answer: Vicarious experience.
       `
     },
     {
       id: 'protection-motivation',
-      heading: '5. Protection Motivation Theory: The Role of Fear',
+      heading: '🛡️ Protection Motivation Theory: Does Fear Work?',
       content: `
-Ronald Rogers’ Protection Motivation Theory (PMT) explains how patients react when confronted with frightening health information—such as smoking warnings or diabetes complications.
+Protection Motivation Theory (PMT), associated with Ronald Rogers, explains how people respond to information about health threats.
 
-When hearing a health warning, the brain runs two rapid evaluations:
+When facing a threat, the mind weighs two big questions.
 
-🔍 1. THREAT APPRAISAL ("How bad is this for me?"):
+🚨 Question 1: How big is the danger? (Threat appraisal)
 
-- Perceived Severity: How serious are the consequences? (e.g., "Uncontrolled hypertension can cause a stroke.")
-- Perceived Vulnerability: How likely is this to happen to me personally?
+- 🔥 Perceived severity: How serious is it? For example, uncontrolled high blood pressure may lead to serious heart and blood vessel problems.
 
-🛡️ 2. COPING APPRAISAL ("Can I actually stop it?"):
+- 🎯 Perceived vulnerability: How likely is it to happen to me? For example, a person with several risk factors sees a higher chance of heart disease.
 
-- Response Efficacy: Will the recommended action actually work? (e.g., "Quitting smoking genuinely lowers my heart attack risk.")
-- Self-Efficacy: Do I have the ability to carry out this action?
-- Response Costs: What money, time, side effects, or inconvenience will this cost me?
+🧰 Question 2: Can I handle it? (Coping appraisal)
 
-🚨 WHY FEAR CAMPAIGNS BACKFIRE:
-High Threat + High Coping = Adaptive Action (Patient takes protective steps).
-High Threat + Low Coping = Maladaptive Avoidance (Patient enters denial, ignores symptoms, or avoids clinic visits to escape anxiety).
+- ✅ Response efficacy: Will the action work? For example, "Stopping smoking can reduce my future health risks."
 
-🩺 CLINICAL TAKEAWAY: Never deliver scary risk statistics without immediately pairing them with simple, achievable steps the patient feels confident taking.
+- 💪 Self-efficacy: Can I do it? For example, "I can follow a structured plan to stop smoking."
+
+- 💸 Response costs: What makes it hard? For example, medicine costs or difficulty attending appointments.
+
+🔀 Two possible paths
+
+- 🟢 Adaptive response: A serious threat plus confidence in a workable solution encourages protective action.
+
+- 🔴 Maladaptive response: A serious threat with no believable way to cope may lead to distress, avoidance or denial.
+
+😨 Fear appeals
+
+Tobacco warnings and messages about the complications of diabetes or high blood pressure may use fear. However, fear alone does not guarantee behaviour change.
+
+If Ravi hears only about serious complications, with no guidance on food, medicine, monitoring or follow-up, he may feel anxious and still not know what to do.
+
+📋 A better health message includes
+
+- 1️⃣ Facts: Accurate information about the threat.
+
+- 2️⃣ Direction: Clear recommendations.
+
+- 3️⃣ Method: Practical instructions.
+
+- 4️⃣ Confidence: Support to build self-belief.
+
+- 5️⃣ Access: Reachable treatment and follow-up.
+
+💡 Takeaway: Explain the risk, and also show what the person can realistically do about it.
       `
     },
     {
       id: 'intention-behavior-gap',
-      heading: '6. The Intention–Behaviour Gap',
+      heading: '🌉 Mind the Gap: From Intention to Action',
       content: `
-Roughly half of all health intentions never turn into action—a phenomenon known as the intention–behaviour gap. Intending to exercise, quit smoking, or book a screening often collapses when met with fatigue, busy schedules, or forgetting.
+"I will start exercising from Monday." Then Monday comes and goes.
 
-Ralph Schwarzer’s Health Action Process Approach (HAPA) bridges this gap by dividing behaviour change into two distinct phases:
+The intention–behaviour gap is the difference between intending to do something and actually doing it.
 
-🧠 PHASE 1: MOTIVATIONAL PHASE ("Deciding to Act")
-The patient forms an intention driven by risk perception, expected benefits, and initial action self-efficacy.
+🕳️ How the gap looks
 
-⚡ PHASE 2: VOLITIONAL PHASE ("Making It Happen & Sticking to It")
-Once intention is formed, four practical self-regulation skills keep the patient on track:
+- 🏃 Exercise: Planning to start, then postponing again.
 
-- 1. Action Planning: Specifying exact details—What, When, Where, and How ("I will walk for 20 minutes at 7:00 AM in the local park on Mon/Wed/Fri").
-- 2. Coping Planning: Anticipating roadblocks in advance ("If it rains in the morning, I will do a 20-minute indoor routine instead").
-- 3. Action Control: Self-monitoring progress using a habit tracker, pillbox, or glucose log.
-- 4. Maintenance & Recovery Self-Efficacy: Confidence to persist through routine stress—and to restart immediately after missing a day instead of giving up completely.
+- 💊 Medicine: Meaning to take it regularly, then forgetting.
 
-🩺 CLINICAL TAKEAWAY: Good intentions fail without logistics. Help patients plan for bad days, not just ideal days.
+- 🚭 Smoking: Deciding to stop, then continuing.
+
+- 📅 Screening: Planning to go, but never booking.
+
+Practical barriers, competing priorities, emotions and distractions can all get in the way.
+
+🧭 The bridge: Health Action Process Approach (HAPA)
+
+Ralph Schwarzer developed HAPA to explain how people move from motivation to lasting health behaviour. It has two broad phases.
+
+🟦 Phase A: Motivational (deciding to change)
+
+- ⚠️ Risk perception: "Am I at risk?"
+
+- 🎁 Expected outcomes: "What will I gain or lose?"
+
+- 💪 Action self-efficacy: "Can I get started?"
+
+Example: A patient understands the risks of inactivity and decides to start exercising.
+
+🟩 Phase B: Volitional (making it happen)
+
+- 🗓️ Action planning: What will I do, and when, where and how? For example, "I will walk for 20 minutes in the nearby park on Monday, Wednesday and Friday mornings."
+
+- 🌧️ Coping planning: What could stop me? For example, "If it rains in the morning, I will walk indoors for 20 minutes instead."
+
+- 📈 Action control: Am I on track? For example, record each completed session in a weekly activity tracker.
+
+- 🔁 Maintenance self-efficacy: "I can keep going, even when it is difficult."
+
+- 🪃 Recovery self-efficacy: "I missed a busy week, but I can restart next week."
+
+💡 Takeaway: Deciding to change is only the start. Planning, monitoring and handling obstacles matter too.
       `
     },
     {
       id: 'implementation-intentions',
-      heading: '7. Implementation Intentions: The Power of If–Then Planning',
+      heading: '⚡ If–Then Plans: Small Formula, Useful Tool',
       content: `
-Developed by psychologist Peter Gollwitzer, implementation intentions eliminate willpower fatigue by pre-programming a specific response to a daily cue:
+Psychologist Peter Gollwitzer developed implementation intentions to help people turn goals into action.
 
-Formula: "IF [specific situation/cue occurs], THEN I will [perform exact target behaviour]."
+🧪 The formula: IF this situation happens, THEN I will do this action.
 
-📋 CLINICAL EXAMPLES OF IF–THEN PLANS:
+🆚 Spot the difference
 
-- Medication Adherence: "If I finish brushing my teeth in the morning, then I will immediately take my prescribed morning tablet."
-- Physical Activity: "If it is 7:00 AM on Monday, Wednesday, or Friday, then I will put on my walking shoes and step outside."
-- Healthy Nutrition: "If I pack my work lunch each evening, then I will add one serving of vegetables first."
-- Follow-Up Care: "If I receive a clinic SMS reminder, then I will confirm the appointment slot within 5 minutes."
+- ❌ Vague: "I will become healthier."
 
-🔗 HABIT STACKING & WHY IT WORKS:
-Linking a new health action onto an automatic daily habit (habit stacking) delegates memory to the environment, reducing forgetfulness and decision fatigue.
+- ✅ Specific: "If I finish dinner, then I will take my planned short walk."
 
-⚠️ MEDICATION SAFETY NOTE: Habit stacking serves strictly as a memory cue—patients must always follow their clinician’s prescribed dosing intervals and food instructions.
+📌 Four real-life examples
+
+- 💊 Medicine: If I finish brushing my teeth in the morning, then I will take my prescribed morning medicine.
+
+- 🏃 Activity: If it is a planned walking morning, then I will put on my shoes and begin my walk.
+
+- 🥗 Eating: If I prepare lunch for work, then I will include the vegetables in my diet plan.
+
+- 📅 Appointment: If I get a follow-up reminder, then I will confirm the visit or contact the clinic.
+
+🚀 Why they can help
+
+- 🧠 Fewer decisions: The choice is made in advance.
+
+- 🔔 Familiar cues: A known moment prompts the action.
+
+- 🎯 Clarity: You know exactly what to do.
+
+- 🛣️ Readiness: You can respond to predictable situations.
+
+- 🔁 Consistency: Repeating the plan supports a routine.
+
+🔗 Habit stacking
+
+This practical approach links a new behaviour to a routine you already have.
+
+- 🪥 Existing habit: Brushing teeth.
+
+- 💊 New behaviour: Taking prescribed medicine.
+
+- 📝 Plan: "After brushing my teeth in the morning, I will take my prescribed medicine."
+
+⚠️ Medicine safety: Always follow the prescribed dose and timing. A habit cue is only a reminder and does not permit changing the schedule.
+
+✍️ Your turn: Pick one small health goal and complete this sentence. "If ______, then I will ______."
       `
     },
     {
       id: 'integrated-clinical-application',
-      heading: '8. Clinical Application: Combining the Five Theories',
+      heading: '🩺 Case Study: Helping Ravi Step by Step',
       content: `
-Let’s apply all five frameworks to a single patient: a 52-year-old newly diagnosed with Type 2 Diabetes who struggles with diet, walking, and daily medication.
+Ravi understands the importance of medicine, activity and diet, but struggles to follow his treatment plan. Each theory helps uncover a different barrier.
 
-- Step 1 — Assess Baseline Needs (Maslow): Check whether they can afford healthy groceries, glucose strips, and safe walking spaces.
-- Step 2 — Foster Autonomous Motivation (SDT): Offer choices between two realistic meal swaps and let them pick their preferred exercise type.
-- Step 3 — Build Practical Confidence (Self-Efficacy): Supervise their first glucometer reading in the clinic so they experience immediate mastery.
-- Step 4 — Balance Risk with Solutions (PMT): Explain long-term glucose risks calmly while proving how small daily changes lower HbA1c.
-- Step 5 — Map Logistics & Backups (HAPA): Co-create a weekly schedule plus a rainy-day indoor backup plan.
-- Step 6 — Automate with Cues (Implementation Intentions): Set the rule: "If I finish breakfast at 8:00 AM, then I will take my prescribed morning dose."
+🗺️ Six-step care journey
 
-🩺 CLINICAL SUMMARY: Combining these five lenses turns vague lifestyle advice into a personalised, step-by-step behavioural prescription.
+- 1️⃣ Check basic needs (Maslow): Does Ravi have food, stable housing, money and access to healthcare?
+
+- 2️⃣ Support choice (SDT): Ravi helps set realistic food and activity goals, with support for autonomy, competence and relatedness.
+
+- 3️⃣ Build confidence (Self-efficacy): He watches demonstrations and practises glucose monitoring and medicine tasks under supervision.
+
+- 4️⃣ Explain risk and solutions (PMT): The professional discusses possible complications along with clear, achievable ways to reduce risk.
+
+- 5️⃣ Make a plan (HAPA): Ravi plans his medicine, meals, activity and glucose checks.
+
+- 6️⃣ Add cues (If–then plans): Daily routines and reminders support the prescribed treatment.
+
+📝 Ravi’s if–then plans
+
+- 🍳 Morning: If I finish breakfast, then I will follow my prescribed morning medicine schedule.
+
+- 🌧️ Rainy day: If heavy rain stops my usual walk, then I will use the indoor activity approved for me.
+
+⚠️ Individual care matters: Medicine schedules, exercise advice and diet plans must suit the patient’s medical condition and professional guidance.
+
+💬 Discuss: Which barrier would you explore first with Ravi, and why?
       `
     },
     {
       id: 'comparison',
-      heading: '9. Comparison of the Five Major Theories',
+      heading: '📊 Five Theories at a Glance',
       content: `
-Each model targets a specific bottleneck in the journey from awareness to lifelong habit:
+Each theory explains a different part of behaviour change. Think of each one as answering its own question.
 
-- Maslow’s Hierarchy of Needs → Focus: Foundational Needs | Core Mechanism: Survival, safety, and social conditions must be supported before health becomes a priority.
-- Self-Determination Theory (SDT) → Focus: Quality of Motivation | Core Mechanism: Autonomy, competence, and relatedness drive self-sustained motivation.
-- Social Cognitive Theory → Focus: Personal Capability | Core Mechanism: Task-specific self-efficacy built through mastery, modelling, coaching, and emotional regulation.
-- Protection Motivation Theory (PMT) → Focus: Response to Health Threats | Core Mechanism: Protective action requires both threat appraisal and strong coping appraisal.
-- Health Action Process Approach (HAPA) → Focus: Bridging Intention to Action | Core Mechanism: Separates intention formation (motivational) from action/coping planning (volitional).
+- 🏔️ Maslow’s Hierarchy: "Are my needs met?" It focuses on five levels of human needs.
 
-🔗 HOW THEY FIT TOGETHER:
-Maslow clears environmental barriers → SDT builds inner drive → Self-Efficacy builds skill confidence → PMT channels risk constructively → HAPA & Implementation Intentions lock in daily execution.
+- 🔥 Self-Determination Theory: "Why am I doing this?" It focuses on autonomy, competence and relatedness.
+
+- 💪 Self-Efficacy (Social Cognitive Theory): "Can I do it?" It focuses on belief in personal ability.
+
+- 🛡️ Protection Motivation Theory: "Should I protect myself, and can I?" It focuses on threat and coping appraisal.
+
+- 🧭 HAPA: "How do I turn my decision into action?" It focuses on motivational and volitional phases.
+
+➕ Bonus tool
+
+- ⚡ Implementation intentions: "What exactly will I do when the moment comes?" They link a specific cue to a planned action.
+
+🤝 Together, these ideas give a broader understanding of health behaviour change.
       `
     },
     {
       id: 'summary',
-      heading: '10. Summary and Key Takeaways',
+      heading: '🎓 Wrap-Up: Key Takeaways',
       content: `
-Sustainable health behaviour change happens when psychological insight meets practical daily structure:
+- 🏔️ Maslow: Basic, safety, belonging, esteem and growth needs influence motivation.
 
-- Maslow’s Hierarchy: Basic physiological, financial, and safety needs shape a patient’s capacity to prioritise health.
-- Self-Determination Theory: Supporting autonomy, competence, and relatedness fosters durable, self-endorsed motivation.
-- Bandura’s Self-Efficacy: Guided mastery experiences build the confidence needed to start and persist.
-- Protection Motivation Theory: Fear appeals only work when paired with high response efficacy and achievable coping steps.
-- HAPA & Implementation Intentions: Action planning, coping planning, and If–Then cues bridge the intention–behaviour gap.
+- 🔥 SDT: Autonomy, competence and relatedness support self-driven motivation.
 
-🎯 FINAL TAKEAWAY: Knowing what is healthy is only the starting line—lasting change is built through confidence, supportive environments, and specific If–Then habits.
+- 💪 Self-efficacy: Confidence affects starting, persisting and recovering from setbacks.
+
+- 🛡️ PMT: People weigh the threat and their ability to cope with it.
+
+- 🧭 HAPA: First form an intention, then translate it into action.
+
+- ⚡ If–then plans: Connect a specific situation with a planned behaviour.
+
+🌟 Final thought: Knowing is not the same as doing.
+
+Lasting health behaviour needs motivation, confidence, opportunity, practical planning and continued support.
+
+✍️ Reflect: Which one health habit would you like to improve, and which idea from this lesson will you try first?
       `
     }
   ],
 
   keyPoints: [
-    'Health behaviour is shaped by psychological, social, environmental, and practical factors—not knowledge alone.',
-    'Maslow’s hierarchy highlights how physiological, safety, and social needs affect healthcare priorities.',
-    'Self-Determination Theory (Deci & Ryan) centres on autonomy, competence, and relatedness.',
-    'Autonomous extrinsic motivation can sustain behaviours that are not inherently fun (like taking medication).',
-    'Bandura’s self-efficacy is task-specific confidence in one’s ability to execute a behaviour.',
-    'Mastery experiences are the strongest of Bandura’s four sources of self-efficacy.',
-    'Protection Motivation Theory weighs threat appraisal against coping appraisal.',
-    'High threat without strong coping appraisal leads to denial and avoidance rather than healthy action.',
-    'Ralph Schwarzer’s HAPA separates the motivational phase from the volitional (action) phase.',
-    'Action planning specifies what, when, where, and how; coping planning prepares for obstacles.',
-    'Peter Gollwitzer’s implementation intentions use "If [cue], then [action]" rules to bridge the intention–behaviour gap.'
+    'Health behaviour is influenced by psychological, social, environmental, and practical factors.',
+    'Maslow proposed five broad categories of human needs.',
+    'Basic needs and social determinants of health may influence the ability to prioritise healthcare.',
+    'Self-Determination Theory was developed by Edward Deci and Richard Ryan.',
+    'The three basic psychological needs in SDT are autonomy, competence, and relatedness.',
+    'Intrinsic motivation involves performing an activity because it is inherently interesting or satisfying.',
+    'Autonomous extrinsic motivation can also support sustained health behaviour.',
+    'Bandura described self-efficacy as belief in one’s ability to perform a specific behaviour.',
+    'The four sources of self-efficacy are mastery experiences, vicarious experiences, verbal persuasion, and physiological and emotional states.',
+    'Protection Motivation Theory involves threat appraisal and coping appraisal.',
+    'Threat appraisal includes perceived severity and perceived vulnerability.',
+    'Coping appraisal includes response efficacy, self-efficacy, and response costs.',
+    'Fear-based communication should be accompanied by realistic and achievable protective actions.',
+    'HAPA was developed by Ralph Schwarzer.',
+    'HAPA distinguishes the motivational phase from the volitional phase.',
+    'Action planning specifies what, when, where, and how.',
+    'Coping planning anticipates obstacles and prepares responses.',
+    'Implementation intentions use an if–then structure.',
+    'Peter Gollwitzer is associated with implementation intentions.',
+    'A specific action plan can help bridge the intention–behaviour gap.'
   ],
 
   rapid: [
     {
       term: 'Health Motivation',
-      definition: 'Psychological processes that drive the initiation and maintenance of health-related behaviours.'
+      definition: 'Psychological processes that influence the adoption and maintenance of health-related behaviours.'
     },
     {
       term: 'Maslow’s Hierarchy',
-      definition: 'Five-tier framework of human needs from physiological survival to self-actualisation.'
+      definition: 'A framework describing five broad categories of human needs.'
+    },
+    {
+      term: 'Physiological Needs',
+      definition: 'Basic biological requirements such as food, water, and sleep.'
     },
     {
       term: 'Self-Determination Theory',
-      definition: 'Deci and Ryan’s model explaining motivation via autonomy, competence, and relatedness.'
+      definition: 'A theory explaining motivation through autonomy, competence, and relatedness.'
     },
     {
       term: 'Intrinsic Motivation',
-      definition: 'Performing an activity because it is inherently enjoyable or personally satisfying.'
+      definition: 'Performing an activity because it is inherently interesting or satisfying.'
     },
     {
       term: 'Extrinsic Motivation',
-      definition: 'Performing an activity to gain an external reward or avoid external pressure.'
+      definition: 'Performing an activity to achieve an external outcome or consequence.'
     },
     {
       term: 'Autonomy',
-      definition: 'Experiencing personal choice and self-direction over one’s health decisions.'
+      definition: 'Feeling that behaviour is personally chosen and self-directed.'
     },
     {
       term: 'Competence',
-      definition: 'Feeling skilled and capable of carrying out a required health task.'
+      definition: 'Feeling capable of performing a particular activity.'
     },
     {
       term: 'Relatedness',
-      definition: 'Feeling respected, understood, and supported by clinicians and peers.'
+      definition: 'Feeling respected, supported, and connected to others.'
     },
     {
       term: 'Self-Efficacy',
-      definition: 'Bandura’s concept of task-specific belief in one’s ability to perform a behaviour.'
+      definition: 'Belief in one’s ability to perform a specific behaviour.'
     },
     {
       term: 'Mastery Experience',
-      definition: 'Building self-efficacy through direct, successful practice of a skill.'
+      definition: 'Building confidence through successful performance.'
     },
     {
       term: 'Vicarious Experience',
-      definition: 'Gaining confidence by observing another person succeed at a task.'
+      definition: 'Learning confidence by observing another person succeed.'
     },
     {
       term: 'Verbal Persuasion',
-      definition: 'Credible encouragement and constructive feedback that strengthen confidence.'
+      definition: 'Credible encouragement and feedback that support confidence.'
     },
     {
       term: 'Protection Motivation Theory',
-      definition: 'Ronald Rogers’ model balancing threat appraisal against coping appraisal.'
+      definition: 'A theory explaining protective health behaviour through threat and coping appraisal.'
     },
     {
       term: 'Threat Appraisal',
-      definition: 'Evaluating perceived severity and personal vulnerability to a health risk.'
+      definition: 'Evaluation of perceived severity and vulnerability.'
     },
     {
       term: 'Coping Appraisal',
-      definition: 'Evaluating response efficacy, self-efficacy, and response costs of protective action.'
+      definition: 'Evaluation of response efficacy, self-efficacy, and response costs.'
     },
     {
       term: 'HAPA',
-      definition: 'Health Action Process Approach (Ralph Schwarzer) linking motivation to volitional execution.'
+      definition: 'Health Action Process Approach, developed by Ralph Schwarzer.'
+    },
+    {
+      term: 'Motivational Phase',
+      definition: 'The phase in which an individual develops an intention to change.'
+    },
+    {
+      term: 'Volitional Phase',
+      definition: 'The phase involving planning, action, and maintenance.'
     },
     {
       term: 'Action Planning',
-      definition: 'Defining the exact what, when, where, and how of an intended health behaviour.'
+      definition: 'Specifying what, when, where, and how a behaviour will be performed.'
     },
     {
       term: 'Coping Planning',
-      definition: 'Anticipating barriers in advance and pre-deciding how to overcome them.'
+      definition: 'Anticipating obstacles and deciding how to respond.'
     },
     {
       term: 'Implementation Intention',
-      definition: 'Peter Gollwitzer’s If–Then plan connecting an environmental cue to a specific action.'
+      definition: 'An if–then plan connecting a specific cue with a planned behaviour.'
     },
     {
       term: 'Intention–Behaviour Gap',
-      definition: 'The disconnect between intending to adopt a healthy habit and actually doing it.'
+      definition: 'The difference between intending to perform a behaviour and actually performing it.'
     },
     {
       term: 'Habit Stacking',
-      definition: 'Anchoring a new health behaviour directly onto an existing daily routine.'
+      definition: 'Linking a new behaviour to an existing routine or habit.'
     }
   ],
 
@@ -430,15 +649,25 @@ Sustainable health behaviour change happens when psychological insight meets pra
   quiz: [
     {
       question: 'Who proposed the hierarchy of needs?',
-      options: ['Albert Bandura', 'Abraham Maslow', 'Edward Deci', 'Ralph Schwarzer'],
+      options: [
+        'Albert Bandura',
+        'Abraham Maslow',
+        'Edward Deci',
+        'Ralph Schwarzer'
+      ],
       answer: 1,
-      explanation: 'Abraham Maslow proposed the five-tier hierarchy of needs in the 1940s.'
+      explanation: 'Abraham Maslow proposed the hierarchy of needs in the 1940s.'
     },
     {
       question: 'Which of the following represents a physiological need?',
-      options: ['Recognition', 'Self-esteem', 'Food and water', 'Social belonging'],
+      options: [
+        'Recognition',
+        'Self-esteem',
+        'Food and water',
+        'Social belonging'
+      ],
       answer: 2,
-      explanation: 'Food, water, sleep, and shelter are foundational physiological requirements.'
+      explanation: 'Food and water are fundamental physiological requirements.'
     },
     {
       question: 'Which statement about Maslow’s hierarchy is most accurate?',
@@ -446,14 +675,19 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'Every individual must satisfy each level completely before moving upward.',
         'It is a theoretical framework, and needs may overlap.',
         'It explains only biological motivation.',
-        'It is a universally proven rigid sequence.'
+        'It is a universally proven sequence of human behaviour.'
       ],
       answer: 1,
-      explanation: 'Maslow’s hierarchy is a guiding framework; people often pursue multiple needs simultaneously.'
+      explanation: 'The hierarchy is a theoretical framework, not a rigid sequence followed by every individual.'
     },
     {
       question: 'Self-Determination Theory was developed by:',
-      options: ['Deci and Ryan', 'Lazarus and Folkman', 'Kobasa and Maddi', 'Beck and Ellis'],
+      options: [
+        'Deci and Ryan',
+        'Lazarus and Folkman',
+        'Kobasa and Maddi',
+        'Beck and Ellis'
+      ],
       answer: 0,
       explanation: 'Edward Deci and Richard Ryan developed Self-Determination Theory.'
     },
@@ -469,27 +703,37 @@ Sustainable health behaviour change happens when psychological insight meets pra
       explanation: 'SDT identifies autonomy, competence, and relatedness as basic psychological needs.'
     },
     {
-      question: 'A patient exercises because they genuinely enjoy walking outdoors. This is an example of:',
-      options: ['Intrinsic motivation', 'External punishment', 'Fear appraisal', 'Response cost'],
+      question: 'A patient exercises because they genuinely enjoy walking. This is an example of:',
+      options: [
+        'Intrinsic motivation',
+        'External punishment',
+        'Fear appraisal',
+        'Response cost'
+      ],
       answer: 0,
-      explanation: 'Intrinsic motivation involves performing an activity because it is inherently enjoyable.'
+      explanation: 'Intrinsic motivation involves performing an activity because it is inherently enjoyable or satisfying.'
     },
     {
       question: 'What does autonomy mean in Self-Determination Theory?',
       options: [
-        'Being forced to follow strict instructions',
+        'Being forced to follow instructions',
         'Feeling that behaviour is personally chosen',
         'Receiving financial rewards',
         'Avoiding all social relationships'
       ],
       answer: 1,
-      explanation: 'Autonomy refers to experiencing personal choice and ownership over one’s behaviour.'
+      explanation: 'Autonomy involves experiencing personal choice and self-direction.'
     },
     {
       question: 'Self-efficacy is primarily associated with:',
-      options: ['Abraham Maslow', 'Albert Bandura', 'Jon Kabat-Zinn', 'Edmund Jacobson'],
+      options: [
+        'Abraham Maslow',
+        'Albert Bandura',
+        'Jon Kabat-Zinn',
+        'Edmund Jacobson'
+      ],
       answer: 1,
-      explanation: 'Albert Bandura introduced self-efficacy within Social Cognitive Theory.'
+      explanation: 'Albert Bandura developed the influential concept of self-efficacy.'
     },
     {
       question: 'What does self-efficacy refer to?',
@@ -500,7 +744,7 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'The availability of healthcare facilities'
       ],
       answer: 1,
-      explanation: 'Self-efficacy is task-specific confidence in one’s ability to execute a particular action.'
+      explanation: 'Self-efficacy is task-specific confidence in one’s ability to perform an action.'
     },
     {
       question: 'Which is an example of a mastery experience?',
@@ -511,25 +755,40 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'Avoiding a difficult task'
       ],
       answer: 1,
-      explanation: 'Mastery experiences build self-efficacy through direct, successful performance.'
+      explanation: 'Mastery experiences build confidence through successful performance.'
     },
     {
       question: 'Observing another patient successfully use an insulin pen is an example of:',
-      options: ['Vicarious experience', 'Response cost', 'Threat appraisal', 'Action control'],
+      options: [
+        'Vicarious experience',
+        'Response cost',
+        'Threat appraisal',
+        'Action control'
+      ],
       answer: 0,
-      explanation: 'Vicarious experience builds confidence by observing peers succeed.'
+      explanation: 'Vicarious experience involves learning by observing another person.'
     },
     {
       question: 'How many major sources of self-efficacy did Bandura describe?',
-      options: ['Two', 'Three', 'Four', 'Six'],
+      options: [
+        'Two',
+        'Three',
+        'Four',
+        'Six'
+      ],
       answer: 2,
-      explanation: 'The four sources are mastery experiences, vicarious experiences, verbal persuasion, and physiological/emotional states.'
+      explanation: 'The four sources are mastery experiences, vicarious experiences, verbal persuasion, and physiological and emotional states.'
     },
     {
       question: 'Protection Motivation Theory is associated with:',
-      options: ['Ronald Rogers', 'Abraham Maslow', 'Carl Rogers', 'Edmund Jacobson'],
+      options: [
+        'Ronald Rogers',
+        'Abraham Maslow',
+        'Carl Rogers',
+        'Edmund Jacobson'
+      ],
       answer: 0,
-      explanation: 'Ronald Rogers developed Protection Motivation Theory.'
+      explanation: 'Ronald Rogers is associated with the development of Protection Motivation Theory.'
     },
     {
       question: 'Which two processes are central to Protection Motivation Theory?',
@@ -540,7 +799,7 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'Action and recovery planning'
       ],
       answer: 1,
-      explanation: 'PMT evaluates protective decisions through threat appraisal and coping appraisal.'
+      explanation: 'PMT explains protective behaviour through threat appraisal and coping appraisal.'
     },
     {
       question: 'Perceived severity refers to:',
@@ -551,13 +810,18 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'The number of available hospitals'
       ],
       answer: 0,
-      explanation: 'Perceived severity reflects how serious an individual believes a health threat is.'
+      explanation: 'Perceived severity concerns the seriousness of a health threat.'
     },
     {
       question: 'Which of the following is part of coping appraisal in PMT?',
-      options: ['Perceived severity', 'Perceived vulnerability', 'Response efficacy', 'Social belonging'],
+      options: [
+        'Perceived severity',
+        'Perceived vulnerability',
+        'Response efficacy',
+        'Social belonging'
+      ],
       answer: 2,
-      explanation: 'Coping appraisal evaluates response efficacy, self-efficacy, and response costs.'
+      explanation: 'Coping appraisal includes response efficacy, self-efficacy, and response costs.'
     },
     {
       question: 'Why may fear-based health messages fail?',
@@ -568,7 +832,7 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'Fear has no relationship with health behaviour.'
       ],
       answer: 2,
-      explanation: 'High threat paired with low coping confidence often triggers denial or avoidance.'
+      explanation: 'Threat information without realistic and achievable protective actions may lead to maladaptive responses.'
     },
     {
       question: 'HAPA stands for:',
@@ -583,9 +847,14 @@ Sustainable health behaviour change happens when psychological insight meets pra
     },
     {
       question: 'Who developed the Health Action Process Approach?',
-      options: ['Peter Gollwitzer', 'Ralph Schwarzer', 'Edward Deci', 'Ronald Rogers'],
+      options: [
+        'Peter Gollwitzer',
+        'Ralph Schwarzer',
+        'Edward Deci',
+        'Ronald Rogers'
+      ],
       answer: 1,
-      explanation: 'Ralph Schwarzer developed the Health Action Process Approach.'
+      explanation: 'Ralph Schwarzer developed HAPA.'
     },
     {
       question: 'Which two broad phases are described in HAPA?',
@@ -596,7 +865,7 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'Primary and secondary'
       ],
       answer: 2,
-      explanation: 'HAPA separates the motivational phase (forming intention) from the volitional phase (acting and maintaining).'
+      explanation: 'HAPA distinguishes the motivational phase from the volitional phase.'
     },
     {
       question: 'Action planning answers which questions?',
@@ -607,7 +876,7 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'What is the severity of the illness?'
       ],
       answer: 1,
-      explanation: 'Action planning specifies the exact practical details of the intended behaviour.'
+      explanation: 'Action planning specifies the practical details of the intended behaviour.'
     },
     {
       question: 'What is coping planning?',
@@ -618,13 +887,18 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'Measuring intelligence'
       ],
       answer: 1,
-      explanation: 'Coping planning prepares specific backup responses for predictable obstacles.'
+      explanation: 'Coping planning prepares the individual to deal with possible obstacles.'
     },
     {
       question: 'Implementation intentions are associated with:',
-      options: ['Peter Gollwitzer', 'Abraham Maslow', 'Suzanne Kobasa', 'Richard Lazarus'],
+      options: [
+        'Peter Gollwitzer',
+        'Abraham Maslow',
+        'Suzanne Kobasa',
+        'Richard Lazarus'
+      ],
       answer: 0,
-      explanation: 'Peter Gollwitzer developed implementation intentions.'
+      explanation: 'Peter Gollwitzer developed the influential concept of implementation intentions.'
     },
     {
       question: 'Which is an example of an implementation intention?',
@@ -635,7 +909,7 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'I know that medication works.'
       ],
       answer: 2,
-      explanation: 'An implementation intention links a specific situational cue to a planned action using an If–Then format.'
+      explanation: 'An implementation intention links a specific cue to a planned behaviour using an if–then structure.'
     },
     {
       question: 'What is the intention–behaviour gap?',
@@ -646,7 +920,7 @@ Sustainable health behaviour change happens when psychological insight meets pra
         'The difference between primary and secondary appraisal'
       ],
       answer: 1,
-      explanation: 'The intention–behaviour gap describes why good intentions frequently fail to translate into action.'
+      explanation: 'The intention–behaviour gap describes why intentions do not always translate into actual behaviour.'
     }
   ]
 };
