@@ -662,6 +662,19 @@ export function getAllAnimations() {
       description:
         'Interactive auditory physiology simulator tracing sound from airborne vibration through middle-ear impedance matching, tonotopic basilar membrane frequency gradients, hair cell tip-link mechanotransduction, and bedside tuning fork diagnostics.',
     },
+    {
+      type: 'stress-appraisal-coping',
+      title: 'Transactional Stress, Appraisal & Coping Simulator',
+      subtitle: 'Demands vs Resources, Cognitive Appraisal, Coping Matcher & Clinical Tools',
+      categoryId: 'healthcare_psychology',
+      categoryName: 'Healthcare Psychology & Communication Skills',
+      icon: '⚖️🧠',
+      badge: 'NEW LESSON',
+      dateAdded: '2026-11-28T00:00:00',
+      isNew: isWithinOneMonth('2026-11-28T00:00:00'),
+      description:
+        'Interactive simulator modeling Lazarus & Folkman’s transactional stress balance, primary/secondary appraisal, problem- vs emotion-focused coping matching, hardiness 3 Cs, and clinical interventions.',
+    },
   ];
 
   // Dynamically find any additional animation types registered in allLessons

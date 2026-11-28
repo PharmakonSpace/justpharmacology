@@ -1,3 +1,4 @@
+import { lessons as stressAppraisalCopingLessons } from './StressAppraisalCoping.js';
 import { lessons as clinicalQuestioningTrapsLessons } from './ClinicalQuestioningTraps.js';
 import { lessons as clinicalCommunicationNoiseLessons } from './ClinicalCommunicationNoise.js';
 import { lessons as TheSPIKESProtocolLessons } from './Healthcare_Psychology_and_communication_skill.js';
@@ -8,6 +9,7 @@ import { lessons as psychologicalFirstAidLessons } from './PsychologicalFirstAid
 import { lessons as clinicalCommunicationFrameworksLessons } from './ClinicalCommunicationFrameworks.js';
 import { lessons as clinicalReflectiveLogLessons } from './ClinicalReflectiveLog.js';
 
+export { lessons as stressAppraisalCopingLessons } from './StressAppraisalCoping.js';
 export { lessons as clinicalQuestioningTrapsLessons } from './ClinicalQuestioningTraps.js';
 export { lessons as clinicalCommunicationNoiseLessons } from './ClinicalCommunicationNoise.js';
 export { lessons as TheSPIKESProtocolLessons } from './Healthcare_Psychology_and_communication_skill.js';
@@ -19,6 +21,7 @@ export { lessons as clinicalCommunicationFrameworksLessons } from './ClinicalCom
 export { lessons as clinicalReflectiveLogLessons } from './ClinicalReflectiveLog.js';
 
 export const HealthcarePsychologyandcommunicationskillLessons = [
+  stressAppraisalCopingLessons,
   clinicalQuestioningTrapsLessons,
   clinicalCommunicationNoiseLessons,
   clinicalReflectiveLogLessons,

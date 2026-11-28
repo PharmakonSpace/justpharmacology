@@ -43,6 +43,7 @@ import { getModulesWithStats, getRecentCurriculumVideos, getAllCurriculumVideos,
 import { usePageSEO, buildLessonSchema } from './utils/seo';
 import SectionContentFormatter from './components/SectionContentFormatter';
 import LessonInfographic from './components/lessons/LessonInfographic';
+import RapidRevisionView from './components/revision/RapidRevisionView';
 
 /* ───────────────────────── helpers ───────────────────────── */
 
@@ -103,6 +104,9 @@ function getLessonStepSections(lesson) {
       ) {
         title = 'Eight-Stage Auditory Transmission & Mechanotransduction Sequence';
         icon = '👂';
+      } else if (key === 'stressSteps') {
+        title = 'Eight-Stage Stress Appraisal & Coping Sequence';
+        icon = '🧠';
       } else if (key === 'biopsychosocialSteps') {
         title =
           lesson.id === 'carl-rogers-client-centered-therapy'
@@ -2064,27 +2068,10 @@ function Revision() {
   usePageSEO({
     title: 'Rapid Pharmacology Revision Cards',
     description:
-      'High-yield pharmacology revision cards and quick-review memory anchors for rapid exam recall (GPAT, USMLE, NCLEX, MBBS).',
+      'High-yield pharmacology revision cards and quick-review memory anchors for rapid exam recall (GPAT, USMLE, NCLEX, MBBS). Filter by module, chapter, or search keywords.',
     canonicalPath: '/revision',
-    keywords: 'rapid pharmacology revision, pharmacology memory cards, high-yield drug facts, GPAT revision, pharmacology cheat sheet',
+    keywords: 'rapid pharmacology revision, pharmacology memory cards, high-yield drug facts, GPAT revision, pharmacology cheat sheet, module chapter filter',
   });
-
-  const cards = lessons.flatMap((l) =>
-    safeArray(l.rapid).map((r, i) => {
-      let text = '';
-      if (typeof r === 'string') {
-        text = r;
-      } else if (r && typeof r === 'object') {
-        text = r.term ? `${r.term} = ${r.definition || r.meaning || ''}` : (typeof r === 'string' ? r : JSON.stringify(r));
-      }
-      return {
-        key: l.id + '-' + i,
-        topic: l.topic,
-        title: l.title,
-        text,
-      };
-    })
-  );
 
   return (
     <main className="container page">
@@ -2093,22 +2080,10 @@ function Revision() {
         <div>
           <div className="eyebrow">FAST REVIEW</div>
           <h1>Rapid Revision</h1>
-          <p>Compact cards for quick recall before class, exams or clinical discussions.</p>
+          <p>Compact cards for quick recall before class, exams or clinical discussions. Filter by module, chapter, or search keywords.</p>
         </div>
       </div>
-      {cards.length === 0 ? (
-        <div className="empty">No revision cards yet.</div>
-      ) : (
-        <div className="revision-grid">
-          {cards.map((c) => (
-            <div className="revision-card" key={c.key}>
-              <span>{c.topic}</span>
-              <h3>{c.title}</h3>
-              <p>{c.text}</p>
-            </div>
-          ))}
-        </div>
-      )}
+      <RapidRevisionView />
     </main>
   );
 }

@@ -14,6 +14,7 @@ import ClinicalCommunicationNoiseAnimation from './ClinicalCommunicationNoiseAni
 import ClinicalQuestioningTrapsAnimation from './ClinicalQuestioningTrapsAnimation';
 import AnatomicalPositionPlanesAnimation from './AnatomicalPositionPlanesAnimation';
 import HearingStructureAndPhysiologyAnimation from './HearingStructureAndPhysiologyAnimation';
+import StressAppraisalCopingAnimation from './StressAppraisalCopingAnimation';
 
 
 export default function Animation({ type }) {
@@ -75,6 +76,13 @@ export default function Animation({ type }) {
     normalizedType === 'ear'
   ) {
     return <HearingStructureAndPhysiologyAnimation />;
+  }
+  if (
+    normalizedType === 'stress-appraisal-coping' ||
+    normalizedType === 'stress-appraisal' ||
+    normalizedType === 'stress-coping'
+  ) {
+    return <StressAppraisalCopingAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||
