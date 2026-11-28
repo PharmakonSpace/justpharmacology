@@ -20,6 +20,7 @@ import PersonalityAndHealthAnimation from './PersonalityAndHealthAnimation';
 import PsychologicalDisordersInHealthcareAnimation from './PsychologicalDisordersInHealthcareAnimation';
 import IllnessPerceptionAndPainAnimation from './IllnessPerceptionAndPainAnimation';
 import HealthMotivationAndBehaviorChangeAnimation from './HealthMotivationAndBehaviorChangeAnimation';
+import MindBodyIllnessPerceptionAnimation from './MindBodyIllnessPerceptionAnimation';
 
 
 export default function Animation({ type }) {
@@ -119,6 +120,12 @@ export default function Animation({ type }) {
     normalizedType === 'health-motivation'
   ) {
     return <HealthMotivationAndBehaviorChangeAnimation />;
+  }
+  if (
+    normalizedType === 'mind-body-illness-perception' ||
+    normalizedType === 'mind-body-map'
+  ) {
+    return <MindBodyIllnessPerceptionAnimation />;
   }
   if (
     normalizedType === 'human-vision' ||

@@ -740,6 +740,19 @@ export function getAllAnimations() {
       description:
         'Interactive simulator exploring basic needs, intrinsic motivation, Bandura’s self-efficacy sources, threat vs. coping appraisal, HAPA stages, and if–then implementation intentions.',
     },
+    {
+      type: 'mind-body-illness-perception',
+      title: 'Mind–Body Map & Illness Coherence Explorer',
+      subtitle: 'SAM/HPA Pathways, Emotion Theories, Illness Coherence & NURSE Empathy',
+      categoryId: 'healthcare_psychology',
+      categoryName: 'Healthcare Psychology & Communication Skills',
+      icon: '🧠❤️',
+      badge: 'NEW LESSON',
+      dateAdded: '2026-11-28T00:00:00',
+      isNew: isWithinOneMonth('2026-11-28T00:00:00'),
+      description:
+        'Interactive explorer demonstrating psychophysiological vs. behavioural mind–body pathways, emotion theories, Leventhal illness coherence, and NURSE communication.',
+    },
   ];
 
   // Dynamically find any additional animation types registered in allLessons

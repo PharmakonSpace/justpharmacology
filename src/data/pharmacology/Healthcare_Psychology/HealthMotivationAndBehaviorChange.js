@@ -1,10 +1,10 @@
 const healthMotivationAndBehaviorChange = {
   id: 'health-motivation-and-behavior-change',
   isNew: true,
-  isLatest: true,
+  isLatest: false,
   badge: 'New Lesson',
   dateAdded: '2026-11-28',
-  addedOrder: 0,
+  addedOrder: 21,
   categoryId: 'healthcare_psychology',
   topic: 'Health Motivation and Behaviour Change',
   title: 'Psychology of Health Motivation: From Intention to Action',
