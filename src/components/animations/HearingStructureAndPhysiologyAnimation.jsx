@@ -766,7 +766,7 @@ export default function HearingStructureAndPhysiologyAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'minmax(0, 1.7fr) minmax(290px, 1fr)',
+              gridTemplateColumns: 'minmax(0, 1.7fr) minmax(min(290px, 100%), 1fr)',
               gap: '18px',
               alignItems: 'start',
             }}
@@ -1524,7 +1524,7 @@ export default function HearingStructureAndPhysiologyAnimation() {
           </div>
 
           {/* Interactive Frequency Selection Buttons */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '8px', marginBottom: '16px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(170px, 100%), 1fr))', gap: '8px', marginBottom: '16px' }}>
             {FREQUENCIES.map((f) => {
               const isSelected = selectedFreq.hz === f.hz;
               return (
@@ -1800,7 +1800,7 @@ export default function HearingStructureAndPhysiologyAnimation() {
           </div>
 
           {/* Case Selection Buttons */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '8px', marginBottom: '16px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(240px, 100%), 1fr))', gap: '8px', marginBottom: '16px' }}>
             {CLINICAL_CASES.map((c) => {
               const isSelected = selectedCaseId === c.id;
               return (
@@ -1829,7 +1829,7 @@ export default function HearingStructureAndPhysiologyAnimation() {
           </div>
 
           {/* Results Comparison Grid */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px', marginBottom: '16px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '14px', marginBottom: '16px' }}>
             {/* Rinne Card */}
             <div style={{ padding: '16px', borderRadius: '12px', background: 'var(--panel)', border: '1px solid var(--border)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>

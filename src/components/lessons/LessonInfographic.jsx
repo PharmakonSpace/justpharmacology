@@ -16,17 +16,7 @@ import {
 export default function LessonInfographic({ infographic, lessonTitle }) {
   if (!infographic) return null;
 
-  const candidateSrcs = Array.from(
-    new Set([
-      infographic.src,
-      ...(infographic.fallbackSrcs || []),
-      '/routes-of-drug-administration.jpg',
-      '/routes-of-drug-administration.png',
-      '/image.png',
-      '/images/routes-of-drug-administration.jpg',
-      '/images/routes-of-drug-administration.png',
-    ])
-  ).filter(Boolean);
+  const candidateSrcs = [infographic.src, ...(infographic.fallbackSrcs || [])].filter(Boolean);
 
   const [currentSrcIndex, setCurrentSrcIndex] = useState(0);
   const [imageLoaded, setImageLoaded] = useState(false);
@@ -103,7 +93,7 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
                 background: '#eff6ff',
                 color: '#1d4ed8',
                 borderRadius: '6px',
-                fontSize: '11px',
+                fontSize: '12px',
                 fontWeight: '700',
                 letterSpacing: '0.04em',
                 textTransform: 'uppercase',
@@ -190,6 +180,8 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
+                  flexWrap: 'wrap',
+                  gap: '8px',
                   padding: '8px 14px',
                   background: '#ffffff',
                   borderBottom: '1px solid #e2e8f0',
@@ -197,9 +189,9 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
                   color: '#64748b',
                 }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <span style={{ fontWeight: '600', color: '#0f172a' }}>High-Yield Reference Chart</span>
-                  <span>· Click image to enlarge &amp; inspect needle angles &amp; mucosal sites</span>
+                <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '6px' }}>
+                  <span style={{ fontWeight: '600', color: '#0f172a' }}>Reference chart</span>
+                  <span>· Select the chart to enlarge it</span>
                 </div>
                 <div style={{ display: 'flex', gap: '6px' }}>
                   <button
@@ -213,7 +205,7 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
                       border: '1px solid #cbd5e1',
                       padding: '4px 8px',
                       borderRadius: '6px',
-                      fontSize: '11px',
+                      fontSize: '12px',
                       fontWeight: '600',
                       color: '#334155',
                       cursor: 'pointer',
@@ -233,7 +225,7 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
                       border: '1px solid #cbd5e1',
                       padding: '4px 8px',
                       borderRadius: '6px',
-                      fontSize: '11px',
+                      fontSize: '12px',
                       fontWeight: '600',
                       color: '#334155',
                       cursor: 'pointer',
@@ -293,9 +285,6 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
                 <span>
                   💡 <strong>Study Tip:</strong> Note the 4 parenteral injection angles: Intramuscular (90°), Subcutaneous (45°), Intravenous (25°), and Intradermal (10–15°).
                 </span>
-                <span style={{ fontSize: '11px', color: '#94a3b8' }}>
-                  Source: Standard Medical Curriculum Framework
-                </span>
               </div>
             </div>
           ) : (
@@ -344,15 +333,15 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
                 }}
               >
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '8px', marginBottom: '8px' }}>
-                  <span style={{ fontWeight: '700', color: '#0d9488' }}>1.</span>
+                  <span style={{ fontWeight: '700', color: '#0f766e' }}>1.</span>
                   <span>In the AI Studio file explorer on the left, open the <code>public/</code> directory.</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '8px', marginBottom: '8px' }}>
-                  <span style={{ fontWeight: '700', color: '#0d9488' }}>2.</span>
+                  <span style={{ fontWeight: '700', color: '#0f766e' }}>2.</span>
                   <span>Drag &amp; drop your image file into <code>public/</code> and name it <strong><code>routes-of-drug-administration.png</code></strong> or <strong><code>image.png</code></strong>.</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
-                  <span style={{ fontWeight: '700', color: '#0d9488' }}>3.</span>
+                  <span style={{ fontWeight: '700', color: '#0f766e' }}>3.</span>
                   <span>The page will instantly display your high-resolution medical infographic right here!</span>
                 </div>
               </div>
@@ -413,7 +402,7 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
               </span>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', gap: '10px' }}>
               <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e0f2fe' }}>
                 <strong style={{ color: '#0369a1', display: 'block', marginBottom: '6px' }}>🧴 Topical Routes</strong>
                 <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '12.5px', color: '#334155' }}>
@@ -472,34 +461,34 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
               </span>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: '10px' }}>
               <div style={{ background: '#ecfdf5', padding: '12px', borderRadius: '8px', border: '1px solid #a7f3d0' }}>
                 <strong style={{ color: '#065f46', display: 'block', marginBottom: '4px' }}>A. Enteral / GI</strong>
                 <p style={{ margin: '0 0 4px', fontSize: '12px', color: '#047857' }}>Oral &amp; Rectal routes</p>
-                <small style={{ color: '#334155', fontSize: '11px' }}>Subject to GI enzymes and first-pass hepatic clearance (partial for rectal).</small>
+                <small style={{ color: '#334155', fontSize: '12px' }}>Subject to GI enzymes and first-pass hepatic clearance (partial for rectal).</small>
               </div>
 
               <div style={{ background: '#fffbeb', padding: '12px', borderRadius: '8px', border: '1px solid #fde68a' }}>
                 <strong style={{ color: '#92400e', display: 'block', marginBottom: '4px' }}>B. Mucosal</strong>
                 <p style={{ margin: '0 0 4px', fontSize: '12px', color: '#b45309' }}>Sublingual, Buccal, Nasal</p>
-                <small style={{ color: '#334155', fontSize: '11px' }}>Direct drainage into systemic veins, completely bypassing hepatic first-pass metabolism.</small>
+                <small style={{ color: '#334155', fontSize: '12px' }}>Direct drainage into systemic veins, completely bypassing hepatic first-pass metabolism.</small>
               </div>
 
               <div style={{ background: '#f5f3ff', padding: '12px', borderRadius: '8px', border: '1px solid #ddd6fe' }}>
                 <strong style={{ color: '#5b21b6', display: 'block', marginBottom: '4px' }}>C. Respiratory</strong>
                 <p style={{ margin: '0 0 4px', fontSize: '12px', color: '#6d28d9' }}>Inhalational aerosols &amp; gases</p>
-                <small style={{ color: '#334155', fontSize: '11px' }}>Alveolar surface area ~100m² provides rapid pulmonary capillary absorption.</small>
+                <small style={{ color: '#334155', fontSize: '12px' }}>Alveolar surface area ~100m² provides rapid pulmonary capillary absorption.</small>
               </div>
 
               <div style={{ background: '#fff7ed', padding: '12px', borderRadius: '8px', border: '1px solid #fed7aa' }}>
                 <strong style={{ color: '#9a3412', display: 'block', marginBottom: '4px' }}>D. Transdermal</strong>
                 <p style={{ margin: '0 0 4px', fontSize: '12px', color: '#ea580c' }}>Transdermal Patch / Systems</p>
-                <small style={{ color: '#334155', fontSize: '11px' }}>Slow, sustained systemic delivery across stratum corneum (e.g. fentanyl, nitroglycerin).</small>
+                <small style={{ color: '#334155', fontSize: '12px' }}>Slow, sustained systemic delivery across stratum corneum (e.g. fentanyl, nitroglycerin).</small>
               </div>
 
               <div style={{ background: '#fef2f2', padding: '12px', borderRadius: '8px', border: '1px solid #fecaca' }}>
                 <strong style={{ color: '#991b1b', display: 'block', marginBottom: '4px' }}>E. Parenteral (Needle)</strong>
-                <ul style={{ margin: 0, paddingLeft: '16px', fontSize: '11.5px', color: '#7f1d1d' }}>
+                <ul style={{ margin: 0, paddingLeft: '16px', fontSize: '12px', color: '#7f1d1d' }}>
                   <li><strong>IV (25°):</strong> 100% bioavailability, instant</li>
                   <li><strong>IM (90°):</strong> Vascular muscle bed</li>
                   <li><strong>SC (45°):</strong> Subcutaneous fat layer</li>

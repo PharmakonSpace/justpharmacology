@@ -1,6 +1,6 @@
 # Just Pharmacology
 
-A modern interactive pharmacology learning platform by **Dr. Manoj Goyal**, designed around simple explanations, animation-based learning, short videos, rapid revision and quizzes.
+A modern interactive pharmacology learning platform inspired by the teaching of **Dr. Manoj Goyal**, designed around simple explanations, animation-based learning, short videos, rapid revision and quizzes.
 
 ## What is included
 
@@ -30,7 +30,7 @@ src/
 ├── data/
 │   ├── categories.js
 │   └── lessons.js
-├── pages/                 # reserved for future page extraction
+├── pages/                 # one file per page
 ├── utils/
 └── App.jsx
 ```
@@ -98,6 +98,13 @@ Never invent video IDs.
 - CMS/admin content editor
 - Supabase backend
 - analytics
+
+## Editing notes
+
+- Pages are in `src/pages/`; extra layout styles are in `src/styles/improvements.css`.
+- `npm run build` creates the sitemap, builds the site and writes per-page sharing metadata (`scripts/prerender.js`).
+- Quiz answer positions are shuffled automatically.
+- Attributed quotes and student messages are hidden. See `src/data/tributes.js`.
 
 ## Educational note
 

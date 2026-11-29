@@ -274,7 +274,7 @@ export default function StressAppraisalCopingAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(250px, 100%), 1fr))',
               gap: '16px'
             }}
           >
@@ -542,7 +542,7 @@ export default function StressAppraisalCopingAnimation() {
             <div style={{ fontSize: '12px', fontWeight: '700', color: '#475569', marginBottom: '8px' }}>
               Select the best-fit coping strategy:
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(190px, 100%), 1fr))', gap: '10px' }}>
               {activeScenario.options.map((opt) => {
                 const chosen = selectedCoping === opt.id;
                 const isBest = opt.id === activeScenario.recommended;
@@ -611,7 +611,7 @@ export default function StressAppraisalCopingAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))',
               gap: '10px'
             }}
           >

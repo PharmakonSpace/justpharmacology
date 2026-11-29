@@ -254,7 +254,7 @@ export default function ClinicalReflectiveLogAnimation() {
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(140px, 100%), 1fr))',
           gap: '8px',
           marginBottom: '20px'
         }}
@@ -401,7 +401,7 @@ export default function ClinicalReflectiveLogAnimation() {
           </div>
 
           {/* Comparison Grid */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '14px' }}>
             {/* Subjective / Flawed Draft */}
             <div
               style={{
@@ -528,7 +528,7 @@ export default function ClinicalReflectiveLogAnimation() {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '12px' }}>
             {scenario.theoreticalLinks.map((th, idx) => (
               <div
                 key={idx}
@@ -563,7 +563,7 @@ export default function ClinicalReflectiveLogAnimation() {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '14px' }}>
             {/* Actual Approach */}
             <div
               style={{
@@ -673,7 +673,7 @@ export default function ClinicalReflectiveLogAnimation() {
             <span style={{ fontSize: '12px', fontWeight: '700', color: '#334155', display: 'block', marginBottom: '8px' }}>
               Reflective Log Portfolio Quality Standards:
             </span>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '8px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: '8px' }}>
               {[
                 { key: 'anonymity', label: 'Confidentiality Enforced (Patient X)' },
                 { key: 'firstPerson', label: 'First-Person Agency ("I chose/felt")' },

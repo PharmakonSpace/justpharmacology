@@ -8,7 +8,7 @@ export const introductionToPharmacologyLesson = {
   dateAdded: '2026-08-15',
   addedOrder: 12,
 
-  categoryId: 'general_pharmacology',
+  categoryId: 'general',
   topic: 'General Pharmacology',
 
   title: 'Introduction to Pharmacology',
@@ -236,7 +236,7 @@ People could observe that a substance produced an effect, but the mechanism resp
 
 Pharmacology developed into an experimental science during the nineteenth century.
 
-The source identifies Rudolf Buchheim as an important figure in the development of experimental pharmacology. He founded the first institute of pharmacology in Germany in 1847.
+Rudolf Buchheim was an important figure in the development of experimental pharmacology. He founded the first institute of pharmacology in Germany in 1847.
 
 Later, Oswald Schmiedeberg and other major pharmacologists, including J. Langley, T. Frazer, P. Ehrlich, A. J. Clark, and J. J. Abel, contributed fundamental concepts to the discipline.
 
@@ -271,7 +271,7 @@ It includes:
 • Effects at subcellular level
 • Effects at macromolecular level
 
-The source gives adrenaline as an example.
+Adrenaline is an example.
 
 Adrenaline interacts with adrenoceptors.
 
@@ -299,7 +299,7 @@ A simple memory rule is:
 
 PHARMACOKINETICS = WHAT THE BODY DOES TO THE DRUG
 
-The source identifies the major pharmacokinetic processes as:
+The major pharmacokinetic processes are:
 
 • Absorption
 • Distribution
@@ -309,9 +309,9 @@ The source identifies the major pharmacokinetic processes as:
 
 These processes determine the concentration of drug available at different sites over time.
 
-The source uses paracetamol as an example.
+Paracetamol is an example.
 
-It describes paracetamol as being rapidly and almost completely absorbed orally, reaching peak blood levels within approximately 30–60 minutes.
+Paracetamol is rapidly and almost completely absorbed orally, reaching peak blood levels within approximately 30–60 minutes.
 
 The example also describes plasma protein binding, distribution, hepatic metabolism, urinary excretion, half-life, and clearance.
 
@@ -367,15 +367,15 @@ Together they explain the relationship between drug concentration and drug effec
       id: 'drug-definition',
       heading: '6. What Is a Drug?',
       content: `
-The source describes a drug as a single active chemical entity present in a medicine and used for diagnosis, prevention, treatment, or cure of disease.
+A drug is a single active chemical entity present in a medicine and used for diagnosis, prevention, treatment, or cure of disease.
 
-The WHO definition presented in the source is broader.
+The WHO definition is broader.
 
-It describes a drug as a substance or product used, or intended to be used, to modify or explore physiological systems or pathological states for the benefit of the recipient.
+In this definition, a drug is a substance or product used, or intended to be used, to modify or explore physiological systems or pathological states for the benefit of the recipient.
 
 The term "drug" is sometimes used in everyday language specifically for addictive, abused, or illicit substances.
 
-The source emphasizes that this restricted use is narrower than the pharmacological meaning of the term.
+This restricted use is narrower than the pharmacological meaning of the term.
 
 In pharmacology, drug is fundamentally a scientific term referring to a substance capable of producing biological effects and, in the medicinal context, having therapeutic or diagnostic application.
 `
@@ -445,7 +445,7 @@ while attempting to minimize:
 
 Host cell damage
 
-The source distinguishes two broad categories of drugs:
+There are two broad categories of drugs:
 
 Pharmacodynamic agents:
 
@@ -491,7 +491,7 @@ PHARMACEUTICS → Science and technology of pharmaceutical formulation and manuf
       content: `
 Toxicology is the study of poisonous effects of drugs and other chemicals.
 
-The source includes chemicals from:
+These include chemicals from:
 
 • Household environments
 • Environmental pollutants
@@ -520,7 +520,7 @@ This makes dose an essential concept in understanding both therapeutic and toxic
       content: `
 A drug can have several different names.
 
-The source describes three major categories:
+There are three major categories:
 
 1. Chemical name
 2. Non-proprietary name
@@ -536,13 +536,13 @@ Understanding these categories prevents confusion when the same active drug appe
       content: `
 The chemical name describes the chemical structure of the drug.
 
-The source gives propranolol as an example with a detailed chemical name.
+Propranolol, for example, has a detailed chemical name.
 
 Chemical names can be extremely precise but are often cumbersome for prescribing and everyday clinical communication.
 
 Manufacturers may initially use a code name during drug development before an approved name is established.
 
-The source gives RO 15-1788 as an example of a development code that later became flumazenil.
+For example, the development code RO 15-1788 later became flumazenil.
 
 Therefore:
 
@@ -560,7 +560,7 @@ Approved/non-proprietary name → practical scientific identification
       content: `
 A non-proprietary name is the name accepted by a competent scientific body or authority.
 
-The source discusses naming systems such as:
+Naming systems include:
 
 • United States Adopted Name (USAN)
 • British Approved Name (BAN)
@@ -568,7 +568,7 @@ The source discusses naming systems such as:
 
 International standardization of drug names helps provide consistency between countries.
 
-The source notes that some older drugs may have more than one non-proprietary name.
+Some older drugs may have more than one non-proprietary name.
 
 Examples include:
 
@@ -576,7 +576,7 @@ Meperidine / Pethidine
 
 Lidocaine / Lignocaine
 
-The term "generic name" is commonly used for a non-proprietary name, although the source notes that this terminology is technically imprecise.
+The term "generic name" is commonly used for a non-proprietary name, although this terminology is technically imprecise.
 
 The important practical point is that non-proprietary names provide a standardized way of identifying active drugs.
 `
@@ -590,7 +590,7 @@ A proprietary or brand name is assigned by the manufacturer and is its property 
 
 One active drug may have multiple brand names.
 
-For example, the source lists multiple brand names for atenolol from different manufacturers.
+For example, atenolol is sold under multiple brand names by different manufacturers.
 
 Brand names may be designed to be:
 
@@ -601,7 +601,7 @@ Brand names may be designed to be:
 
 Brand names may also differ between countries.
 
-The source gives timolol eye drops as an example, noting different marketed brand names in the USA and India.
+Timolol eye drops, for example, are marketed under different brand names in the USA and India.
 
 This explains why relying only on brand names can create confusion when identifying the active drug.
 `
@@ -611,7 +611,7 @@ This explains why relying only on brand names can create confusion when identify
       id: 'why-nonproprietary',
       heading: '16. Why Non-Proprietary Names Matter',
       content: `
-The source gives several reasons for using non-proprietary names in prescribing:
+There are several reasons for using non-proprietary names in prescribing:
 
 • Uniformity
 • Convenience
@@ -622,7 +622,7 @@ Pharmacological relationships can also become easier to recognize from standardi
 
 For example, several beta-blockers share recognizable naming patterns even though their individual brand names may be completely different.
 
-However, the source also notes that dependable brand prescribing may sometimes be considered when consistency of product quality and bioavailability is particularly important and regulatory quality control is not rigorous.
+However, dependable brand prescribing may sometimes be considered when consistency of product quality and bioavailability is particularly important and regulatory quality control is not rigorous.
 
 The key lesson is not that one naming system is universally sufficient.
 
@@ -638,7 +638,7 @@ Drug compendia are compilations of information about drugs, generally organized 
 
 They provide practical information about medicinal products.
 
-The source distinguishes official and non-official compendia.
+Compendia may be official or non-official.
 
 Official compendia include pharmacopoeias and formularies produced by government authorities and having legal status in their respective settings.
 
@@ -652,7 +652,7 @@ Non-official compendia may be produced by professional organizations and provide
       content: `
 Pharmacopoeias contain detailed standards and specifications related to officially recognized drugs.
 
-The source describes information such as:
+This includes information such as:
 
 • Chemical structure
 • Molecular weight
@@ -667,7 +667,7 @@ The source describes information such as:
 
 They are particularly important to drug manufacturers and regulatory authorities.
 
-Examples mentioned in the source include:
+Examples include:
 
 • Indian Pharmacopoeia (IP)
 • British Pharmacopoeia (BP)
@@ -702,7 +702,7 @@ Formularies may also include:
 • Treatment guidelines
 • Informative appendices
 
-The source notes that formularies can be particularly helpful to prescribers.
+Formularies can be particularly helpful to prescribers.
 `
     },
 
@@ -710,11 +710,11 @@ The source notes that formularies can be particularly helpful to prescribers.
       id: 'other-compendia',
       heading: '20. Other Drug References',
       content: `
-The source also describes non-official drug references.
+There are also non-official drug references.
 
-Martindale: The Complete Drug Reference is presented as an extensive international compilation of information about medicines.
+Martindale: The Complete Drug Reference is an extensive international compilation of information about medicines.
 
-The source describes it as containing:
+It contains:
 
 • Pharmaceutical information
 • Pharmacological information
@@ -737,7 +737,7 @@ Together, drug compendia provide structured sources of information that support 
       content: `
 Essential medicines are medicines selected to satisfy the priority healthcare needs of a population.
 
-The WHO definition presented in the source emphasizes:
+The WHO definition emphasizes:
 
 • Public health relevance
 • Evidence of efficacy
@@ -762,7 +762,7 @@ Therefore, selection focuses not simply on whether a medicine exists, but on whe
       id: 'essential-medicine-selection',
       heading: '22. Criteria for Selecting Essential Medicines',
       content: `
-The source identifies several criteria used when selecting essential medicines.
+Several criteria are used when selecting essential medicines.
 
 1. Efficacy and safety
 
@@ -808,7 +808,7 @@ Local capacity may also be considered.
 
 10. Fixed-dose combinations
 
-The source states that most essential medicines should be single compounds. Fixed-ratio combinations should be included when the combination provides a demonstrated therapeutic, safety, adherence, or drug-resistance advantage.
+Most essential medicines should be single compounds. Fixed-ratio combinations should be included when the combination provides a demonstrated therapeutic, safety, adherence, or drug-resistance advantage.
 
 11. Continuous review
 
@@ -820,17 +820,17 @@ Essential-medicine selection should change as public-health priorities, epidemio
       id: 'who-model-list',
       heading: '23. WHO Model List and National Lists',
       content: `
-The source describes the WHO Model List of Essential Drugs as a framework that member countries can adapt according to their local needs.
+The WHO Model List of Essential Drugs is a framework that member countries can adapt according to their local needs.
 
-It notes that the first WHO Model List was introduced in 1977 and subsequently revised.
+The first WHO Model List was introduced in 1977 and subsequently revised.
 
-The source also discusses India's National Essential Drugs List and its later development as the National List of Essential Medicines.
+India's National Essential Drugs List was later developed into the National List of Essential Medicines.
 
 The underlying principle is:
 
 Global guidance → Local adaptation → National priority healthcare needs
 
-The source also describes potential benefits of adopting essential-medicine lists for procurement and supply, including improved availability, cost savings, and more rational use of medicines.
+Potential benefits of adopting essential-medicine lists for procurement and supply include improved availability, cost savings, and more rational use of medicines.
 `
     },
 
@@ -842,11 +842,11 @@ Drugs can also be classified according to whether they require a prescription.
 
 Prescription drugs are medicines that, under applicable drug regulations, require a prescription from a registered medical practitioner.
 
-The source discusses Schedule H medicines in the Indian regulatory context.
+In India, Schedule H covers certain prescription medicines.
 
 Non-prescription or over-the-counter (OTC) medicines can be obtained without a prescription under applicable regulations.
 
-Examples mentioned in the source include:
+Examples include:
 
 • Simple analgesics such as paracetamol and aspirin
 • Antacids
@@ -868,7 +868,7 @@ Prescription status is a regulatory classification, not simply a measure of whet
       content: `
 Orphan drugs are medicines or biological products developed for diagnosis, prevention, or treatment of rare diseases or conditions.
 
-The source also includes certain diseases that are more common but restricted to resource-poor or endemic settings where development and marketing may not reasonably recover their costs.
+The term also covers certain diseases that are more common but restricted to resource-poor or endemic settings where development and marketing may not reasonably recover their costs.
 
 The central problem is economic:
 
@@ -878,7 +878,7 @@ Despite this, orphan drugs may be medically important and potentially life-savin
 
 Governments may therefore provide incentives to encourage pharmaceutical companies to develop and market treatments for rare diseases.
 
-The source gives examples including:
+Examples include:
 
 • Sodium nitrite
 • Fomepizole
@@ -1014,7 +1014,7 @@ Together, these concepts provide the foundation for studying the rest of pharmac
     'Pharmacology is the foundation for rational therapeutics.'
   ],
 
-  animation: 'introduction-to-pharmacology',
+  animation: 'drug-receptor',
 
   quiz: [
     {
@@ -1079,7 +1079,7 @@ Together, these concepts provide the foundation for studying the rest of pharmac
       ],
       answer: 1,
       explanation:
-        'The source describes absorption, distribution, biotransformation, and excretion as major pharmacokinetic processes.'
+        'Absorption, distribution, biotransformation, and excretion are major pharmacokinetic processes.'
     },
 
     {
@@ -1118,7 +1118,7 @@ Together, these concepts provide the foundation for studying the rest of pharmac
       ],
       answer: 1,
       explanation:
-        'The source states that clinical pharmacology aims to generate data for optimum use of drugs and supports evidence-based medicine.'
+        'Clinical pharmacology aims to generate data for optimum use of drugs and supports evidence-based medicine.'
     },
 
     {
@@ -1248,7 +1248,7 @@ Together, these concepts provide the foundation for studying the rest of pharmac
       ],
       answer: 0,
       explanation:
-        'The source identifies efficacy, safety, quality, cost, availability, disease patterns, and other factors as relevant considerations.'
+        'Efficacy, safety, quality, cost, availability, disease patterns, and other factors are relevant considerations.'
     },
 
     {

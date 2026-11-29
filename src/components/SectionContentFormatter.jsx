@@ -13,6 +13,9 @@ import {
   Sparkles,
 } from 'lucide-react';
 
+// A bullet is "•", or "-" / "*" followed by a space. "**bold**" is not a bullet.
+const BULLET = /^(?:•\s*|[-*]\s+)/;
+
 /**
  * Highlights clinical terms, test results, and anatomical formulas
  */
@@ -20,7 +23,7 @@ function formatInlineText(text) {
   if (typeof text !== 'string') return text;
 
   // Split by bold markdown **text**
-  const parts = text.split(/(\*\*.*?\*\*)/g);
+  const parts = text.split(/(\*\*[\s\S]+?\*\*)/g);
 
   return parts.map((part, i) => {
     if (part.startsWith('**') && part.endsWith('**')) {
@@ -47,7 +50,7 @@ function formatInlineText(text) {
                 display: 'inline-block',
                 padding: '1px 6px',
                 borderRadius: '4px',
-                fontSize: '11.5px',
+                fontSize: '12px',
                 fontWeight: '700',
                 fontFamily: 'monospace',
                 background: isNormal ? '#ecfdf5' : isConductive ? '#fef2f2' : '#f1f5f9',
@@ -87,7 +90,7 @@ function PathwayCascade({ steps }) {
           display: 'flex',
           alignItems: 'center',
           gap: '6px',
-          fontSize: '11.5px',
+          fontSize: '12px',
           fontWeight: '700',
           color: '#0369a1',
           textTransform: 'uppercase',
@@ -122,7 +125,7 @@ function PathwayCascade({ steps }) {
                   color: idx === 0 || idx === steps.length - 1 ? '#ffffff' : '#0369a1',
                   display: 'grid',
                   placeItems: 'center',
-                  fontSize: '11px',
+                  fontSize: '12px',
                   fontWeight: '700',
                   flexShrink: 0,
                 }}
@@ -189,15 +192,15 @@ function ClinicalProcedureCard({ title, bullets, stepNumber }) {
               borderRadius: '6px',
               background: theme.badgeBg,
               color: '#ffffff',
-              fontSize: '11px',
+              fontSize: '12px',
               fontWeight: '800',
               letterSpacing: '0.04em',
               textTransform: 'uppercase',
             }}
           >
-            {stepNumber ? `Test ${stepNumber}` : 'Clinical Test'}
+            {`${isRinne || isWeber ? 'Test' : 'Point'} ${stepNumber}`}
           </span>
-          <strong style={{ fontSize: '14px', color: '#0f172a' }}>{title}</strong>
+          <strong style={{ fontSize: '14px', color: '#0f172a' }}>{formatInlineText(title)}</strong>
         </div>
         <Icon size={16} color={theme.text} />
       </div>
@@ -280,7 +283,8 @@ function BulletList({ items }) {
         const colonIndex = item.indexOf(':');
         let leadIn = null;
         let rest = item;
-        if (colonIndex > 0 && colonIndex < 35) {
+        // Keep **bold** pairs intact when splitting at the colon
+        if (colonIndex > 0 && colonIndex < 35 && !item.includes('**')) {
           leadIn = item.substring(0, colonIndex + 1);
           rest = item.substring(colonIndex + 1);
         }
@@ -310,7 +314,7 @@ function BulletList({ items }) {
                 borderRadius: '50%',
                 background: '#e0f2fe',
                 color: '#0284c7',
-                fontSize: '10px',
+                fontSize: '12px',
                 fontWeight: '800',
                 flexShrink: 0,
                 marginTop: '2px',
@@ -423,7 +427,7 @@ function ClassificationTreeCard({ content }) {
         </div>
         <span
           style={{
-            fontSize: '10.5px',
+            fontSize: '12px',
             textTransform: 'uppercase',
             letterSpacing: '0.06em',
             padding: '3px 9px',
@@ -538,7 +542,7 @@ export default function SectionContentFormatter({ content }) {
               .split('\n')
               .map((l) => l.trim())
               .filter(Boolean)
-              .map((l) => l.replace(/^[•\-\*]\s*/, ''));
+              .map((l) => l.replace(BULLET, ''));
 
             return (
               <ClinicalProcedureCard
@@ -578,15 +582,15 @@ export default function SectionContentFormatter({ content }) {
       {paragraphs.map((para, pIdx) => {
         // Bullet group inside paragraph
         const lines = para.split('\n').map((l) => l.trim()).filter(Boolean);
-        const hasBullets = lines.some((l) => l.startsWith('•') || l.startsWith('-') || l.startsWith('*'));
+        const hasBullets = lines.some((l) => BULLET.test(l));
 
         if (hasBullets) {
           const regularLines = [];
           const bulletLines = [];
 
           lines.forEach((l) => {
-            if (l.startsWith('•') || l.startsWith('-') || l.startsWith('*')) {
-              bulletLines.push(l.replace(/^[•\-\*]\s*/, ''));
+            if (BULLET.test(l)) {
+              bulletLines.push(l.replace(BULLET, ''));
             } else {
               regularLines.push(l);
             }

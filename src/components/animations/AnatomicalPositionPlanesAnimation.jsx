@@ -297,7 +297,7 @@ export default function AnatomicalPositionPlanesAnimation() {
           </div>
 
           {/* Plane Selector Buttons */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '10px', marginBottom: '20px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: '10px', marginBottom: '20px' }}>
             {PLANES_DATA.map((p) => {
               const isSelected = selectedPlane === p.id;
               return (
@@ -349,7 +349,7 @@ export default function AnatomicalPositionPlanesAnimation() {
             </p>
 
             {/* Subdivisions & Clinical Radiology View */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '12px', marginBottom: '14px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '12px', marginBottom: '14px' }}>
               <div style={{ padding: '12px', borderRadius: '8px', background: '#ffffff', border: '1px solid #e2e8f0' }}>
                 <strong style={{ fontSize: '12px', color: '#0f172a' }}>Geometry &amp; Orientation:</strong>
                 <p style={{ margin: '4px 0 0', fontSize: '11.5px', color: '#64748b', lineHeight: 1.4 }}>
@@ -373,7 +373,7 @@ export default function AnatomicalPositionPlanesAnimation() {
               <strong style={{ fontSize: '12px', color: '#0f172a', display: 'block', marginBottom: '6px' }}>
                 Key Anatomical Structures Rendered in this Plane:
               </strong>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '8px' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: '8px' }}>
                 {plane.sliceContent.map((item, idx) => (
                   <div key={idx} style={{ padding: '10px', borderRadius: '6px', background: '#ffffff', border: '1px solid #e2e8f0' }}>
                     <strong style={{ fontSize: '12px', color: plane.color }}>{item.organ}</strong>
@@ -398,7 +398,7 @@ export default function AnatomicalPositionPlanesAnimation() {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '14px' }}>
             {DIRECTIONAL_PAIRS.map((pair, idx) => (
               <div
                 key={idx}
@@ -477,7 +477,7 @@ export default function AnatomicalPositionPlanesAnimation() {
           {/* FOUR QUADRANTS VIEW */}
           {abdomenView === 'quadrants' && (
             <div>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px', marginBottom: '18px' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(240px, 100%), 1fr))', gap: '14px', marginBottom: '18px' }}>
                 {QUADRANTS.map((q) => {
                   const isSelected = selectedQuadrant === q.id;
                   return (

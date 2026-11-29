@@ -231,7 +231,7 @@ export default function IllnessPerceptionAndPainAnimation() {
       {/* TAB 1: Gate Control & Descending Modulation */}
       {activeTab === 'gate-control' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(230px, 100%), 1fr))', gap: '12px' }}>
             <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '14px' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
                 <span style={{ fontSize: '13px', fontWeight: '800', color: '#b91c1c', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
@@ -374,7 +374,7 @@ export default function IllnessPerceptionAndPainAnimation() {
             })}
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(240px, 100%), 1fr))', gap: '12px' }}>
             <div style={{ background: '#ecfdf5', border: '1px solid #a7f3d0', borderRadius: '12px', padding: '14px' }}>
               <div style={{ fontSize: '13.5px', fontWeight: '800', color: '#065f46', marginBottom: '6px', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
                 <CheckCircle2 size={16} /> Patient A — Adaptive Representation
@@ -458,7 +458,7 @@ export default function IllnessPerceptionAndPainAnimation() {
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '8px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(150px, 100%), 1fr))', gap: '8px' }}>
             {cycleSteps.map((step, idx) => {
               const selected = activeCycleIdx === idx;
               const accent = pathwayMode === 'fear' ? '#dc2626' : '#059669';

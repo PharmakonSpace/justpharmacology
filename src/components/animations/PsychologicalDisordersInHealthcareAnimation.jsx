@@ -266,7 +266,7 @@ export default function PsychologicalDisordersInHealthcareAnimation() {
             })}
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(230px, 100%), 1fr))', gap: '12px' }}>
             <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '14px' }}>
               <div style={{ fontWeight: '800', fontSize: '13.5px', color: activeDiff.color, marginBottom: '8px' }}>
                 {activeDiff.leftTitle}
@@ -335,7 +335,7 @@ export default function PsychologicalDisordersInHealthcareAnimation() {
             </button>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '10px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(170px, 100%), 1fr))', gap: '10px' }}>
             {GUT_BRAIN_NODES.map((node) => {
               const active = node.id === selectedNode;
               return (
@@ -427,7 +427,7 @@ export default function PsychologicalDisordersInHealthcareAnimation() {
             <p style={{ margin: '0 0 12px', fontSize: '13.5px', fontWeight: '700', color: '#0f172a' }}>
               {activeComm.prompt}
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(230px, 100%), 1fr))', gap: '10px' }}>
               {activeComm.options.map((opt) => {
                 const chosen = chosenReply === opt.id;
                 return (

@@ -22,7 +22,7 @@ for (const r of staticRoutes) {
 }
 
 for (const lesson of allLessons) {
-  const lastmod = lesson.dateAdded || TODAY;
+  const lastmod = (lesson.dateAdded || TODAY).slice(0, 10);
   xml += `  <url>\n    <loc>${BASE_URL}/lesson/${lesson.id}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n  </url>\n`;
 }
 

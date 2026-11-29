@@ -7,7 +7,7 @@ export const routesOfDrugAdministrationLesson = {
   badge: 'NEW CHAPTER',
   dateAdded: '2026-08-17',
   addedOrder: 14,
-  categoryId: 'general_pharmacology',
+  categoryId: 'general',
   topic: 'General Pharmacology',
   title: 'Routes of Drug Administration',
   subtitle: 'Understanding Local and Systemic Drug Delivery and Choosing the Appropriate Route',
@@ -26,18 +26,11 @@ export const routesOfDrugAdministrationLesson = {
   `,
 
   infographic: {
-    src: '/routes-of-drug-administration.jpg',
-    fallbackSrcs: [
-      '/routes-of-drug-administration.png',
-      '/image.png',
-      '/images/routes-of-drug-administration.jpg',
-      '/images/routes-of-drug-administration.png',
-      '/routes_of_drug_administration.png'
-    ],
+    src: '/routes-of-drug-administration.svg',
     title: 'Master Classification: Routes of Drug Administration',
     badge: 'High-Yield Clinical Map',
-    alt: 'Master flowchart of Routes of Drug Administration showing Local Routes (Topical, Local injection, Local arterial) and Systemic Routes (Enteral, Mucosal, Respiratory, Transdermal, Parenteral with needle angles IV 25°, IM 90°, SC 45°, ID 10-15°)',
-    caption: 'Comprehensive anatomical and clinical flowchart separating drug delivery into Local Routes (targeted to a specific site) versus Systemic Routes (circulated through the bloodstream), including topical sites, local injections, mucosal membranes, and parenteral needle angles.'
+    alt: 'Master flowchart of Routes of Drug Administration showing Local Routes (Topical, Local injection, Local arterial) and Systemic Routes (Enteral, Mucosal, Respiratory, Transdermal, Parenteral with typical needle angles for IV, IM, SC and ID injection)',
+    caption: 'Comprehensive anatomical and clinical flowchart separating drug delivery into Local Routes (targeted to a specific site) versus Systemic Routes (circulated through the bloodstream), including topical sites, local injections, mucosal membranes, and parenteral routes.'
   },
 
   video: {
@@ -295,7 +288,7 @@ export const routesOfDrugAdministrationLesson = {
           - **Intravenous (IV)**: Direct venous access providing 100% bioavailability, instant onset, and precise dose titration in clinical emergencies.
           - **Intramuscular (IM)**: Deposition into large vascular skeletal muscle beds (deltoid, gluteus maximus, vastus lateralis) for predictable absorption and long-acting depot preparations.
           - **Subcutaneous (SC)**: Injected into loose subcutaneous hypodermis for slower, steady absorption; ideal for patient self-injection (insulin, low-molecular-weight heparin) and subdermal implants.
-          - **Intradermal (ID)**: Injected directly into the upper dermis creating a characteristic circumscribed bleb; reserved for diagnostic antigen testing (Mantoux test, allergy scratch tests) and BCG vaccination.
+          - **Intradermal (ID)**: Injected directly into the upper dermis creating a characteristic circumscribed bleb; reserved for diagnostic antigen testing (Mantoux test, intradermal allergy testing) and BCG vaccination.
       `
     },
 
@@ -328,7 +321,7 @@ export const routesOfDrugAdministrationLesson = {
         Drugs may be delivered to localized lesions involving the skin,
         oropharyngeal or nasal mucosa, eyes, ear canal, anal canal, or vagina.
 
-        Dosage forms mentioned in the source include:
+        Common dosage forms include:
 
         • Lotions
         • Ointments
@@ -358,7 +351,7 @@ export const routesOfDrugAdministrationLesson = {
         For local administration, the drug should be in a form that permits
         slow systemic absorption when local action is intended.
 
-        Examples mentioned in the source include:
+        Examples include:
 
         • Intra-articular injection into a joint
         • Infiltration around a nerve
@@ -377,9 +370,9 @@ export const routesOfDrugAdministrationLesson = {
         Close intra-arterial injection can be used when delivery through
         a particular arterial supply is desired.
 
-        The source gives angiographic contrast media as an example.
+        Angiographic contrast media are an example.
 
-        It also describes infusion of anticancer drugs into arteries such
+        Anticancer drugs may also be infused into arteries such
         as the femoral or brachial artery to localize treatment for limb
         malignancies.
       `
@@ -492,7 +485,7 @@ export const routesOfDrugAdministrationLesson = {
         In buccal administration, the drug is placed against the buccal
         mucosa of the mouth.
 
-        The source states that lipid-soluble and non-irritating drugs are
+        Lipid-soluble and non-irritating drugs are
         suitable for these routes.
 
         Absorption is relatively rapid and action may occur within minutes.
@@ -519,7 +512,7 @@ export const routesOfDrugAdministrationLesson = {
         This route may be useful when oral administration is difficult,
         including situations involving recurrent vomiting or unconsciousness.
 
-        However, the source notes that rectal administration can be
+        However, rectal administration can be
         inconvenient and embarrassing and that absorption may be slower,
         irregular, and unpredictable.
 
@@ -527,7 +520,7 @@ export const routesOfDrugAdministrationLesson = {
         and ergotamine, are mentioned as examples of drugs that may be
         administered rectally.
 
-        The source also explains that drug absorbed through external
+        Drug absorbed through external
         haemorrhoidal veins can partially bypass the liver, whereas drug
         absorbed through internal haemorrhoidal veins does not follow
         the same pathway.
@@ -544,13 +537,13 @@ export const routesOfDrugAdministrationLesson = {
         The drug may be incorporated into an ointment and applied over
         a specified area of skin.
 
-        According to the source, absorption may be enhanced by:
+        Absorption may be enhanced by:
 
         • Rubbing the preparation
         • Using an oily base
         • Applying an occlusive dressing
 
-        The source also notes that this route can bypass hepatic first-pass
+        This route can bypass hepatic first-pass
         metabolism for drug entering systemic circulation through the skin.
       `
     },
@@ -577,7 +570,7 @@ export const routesOfDrugAdministrationLesson = {
         • Buttock
         • Mastoid region
 
-        Examples mentioned in the source include transdermal preparations
+        Examples include transdermal preparations
         of GTN, fentanyl, nicotine, and estradiol.
 
         Advantages described include:
@@ -611,7 +604,7 @@ export const routesOfDrugAdministrationLesson = {
         This permits controlled administration with moment-to-moment
         adjustment.
 
-        The source also notes that irritant vapours can cause inflammation
+        Irritant vapours can cause inflammation
         of the respiratory tract and increase secretion.
       `
     },
@@ -624,14 +617,14 @@ export const routesOfDrugAdministrationLesson = {
 
         The route bypasses digestive juices and hepatic first-pass metabolism.
 
-        Examples mentioned in the source include:
+        Examples include:
 
         • GnRH agonists
         • Desmopressin
 
         These may be administered as sprays or nebulized solutions.
 
-        The source also notes that nasal administration has been explored
+        Nasal administration has been explored
         for certain peptide drugs and for approaches involving drugs such
         as insulin and strategies intended to bypass the blood-brain barrier.
       `
@@ -678,8 +671,7 @@ export const routesOfDrugAdministrationLesson = {
         In subcutaneous administration, the drug is deposited into
         loose subcutaneous tissue.
 
-        The source describes subcutaneous tissue as less vascular than
-        muscle, so absorption is slower than after intramuscular injection.
+        Subcutaneous tissue is less vascular than muscle, so absorption is slower than after intramuscular injection.
 
         Important characteristics include:
 
@@ -691,7 +683,7 @@ export const routesOfDrugAdministrationLesson = {
         • Absorption can be delayed in shock because of vasoconstriction
         • Depot preparations can be used for prolonged action
 
-        Special forms described in the source include dermojet administration
+        Special forms include dermojet administration
         and pellet implantation.
       `
     },
@@ -708,7 +700,7 @@ export const routesOfDrugAdministrationLesson = {
         The solution passes through the superficial layers and is deposited
         in subcutaneous tissue.
 
-        The source describes this method as essentially painless and suitable
+        This method is essentially painless and suitable
         for mass inoculation.
       `
     },
@@ -720,17 +712,16 @@ export const routesOfDrugAdministrationLesson = {
         A solid drug pellet can be introduced into subcutaneous tissue
         using a trocar and cannula.
 
-        The source describes this approach as providing sustained release
+        This approach provides sustained release
         over weeks or months.
 
-        It also describes nonbiodegradable and biodegradable implants
+        Implants may be nonbiodegradable or biodegradable
         in which drug is released slowly and relatively uniformly.
 
         Nonbiodegradable implants require later removal, whereas biodegradable
         implants do not require removal for that reason.
 
-        The source mentions use in hormones and contraceptives and gives
-        NORPLANT as an example.
+        It is used for hormones and contraceptives; NORPLANT is an example.
       `
     },
 
@@ -759,7 +750,7 @@ export const routesOfDrugAdministrationLesson = {
         Self-injection may be impractical because deeper penetration is
         required.
 
-        The source advises avoiding intramuscular injections in patients
+        Avoid intramuscular injections in patients
         receiving anticoagulant treatment because of the risk of local
         haematoma.
       `
@@ -777,7 +768,7 @@ export const routesOfDrugAdministrationLesson = {
 
         This makes the route particularly valuable in emergency situations.
 
-        The source notes that the drug becomes diluted in blood, allowing
+        The drug becomes diluted in blood, allowing
         administration of some highly irritant drugs that would not be
         suitable for other routes.
 
@@ -795,10 +786,9 @@ export const routesOfDrugAdministrationLesson = {
         Intravenous administration provides 100% bioavailability.
 
         When the response can be accurately measured and the drug is short
-        acting, the dose can be titrated according to response. The source
-        gives blood pressure and sodium nitroprusside as examples.
+        acting, the dose can be titrated according to response. Blood pressure control with sodium nitroprusside is an example.
 
-        The source describes intravenous administration as a high-risk route
+        Intravenous administration is a high-risk route
         because vital organs can be exposed rapidly to high drug concentrations.
       `
     },
@@ -816,7 +806,7 @@ export const routesOfDrugAdministrationLesson = {
         • BCG vaccination
         • Sensitivity testing
 
-        The source describes intradermal administration as a route used
+        Intradermal administration is used
         for specific purposes rather than routine systemic drug delivery.
       `
     },
@@ -828,10 +818,10 @@ export const routesOfDrugAdministrationLesson = {
         The route of administration influences whether and how much drug
         is exposed to hepatic first-pass metabolism.
 
-        The source emphasizes that orally absorbed drug undergoes first-pass
+        Orally absorbed drug undergoes first-pass
         metabolism in the intestinal wall and liver.
 
-        It also states that approximately half of drug absorbed from the
+        Approximately half of drug absorbed from the
         rectum passes through the liver, depending on the venous drainage
         through which the drug is absorbed.
 
@@ -1014,7 +1004,7 @@ export const routesOfDrugAdministrationLesson = {
     }
   ],
 
-  animation: 'routes-of-drug-administration',
+  animation: 'absorption',
 
   quiz: [
     {
@@ -1027,7 +1017,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 1,
       explanation:
-        'The source broadly divides routes into local routes and systemic routes.'
+        'Routes are broadly divided into local routes and systemic routes.'
     },
 
     {
@@ -1066,7 +1056,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 1,
       explanation:
-        'The source describes oral ingestion as the oldest and commonest mode of administration.'
+        'Oral ingestion is the oldest and commonest mode of administration.'
     },
 
     {
@@ -1079,7 +1069,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 2,
       explanation:
-        'The source notes that oral drug absorption may be variable and erratic.'
+        'Oral drug absorption may be variable and erratic.'
     },
 
     {
@@ -1105,7 +1095,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 0,
       explanation:
-        'The source specifically lists glyceryl trinitrate (GTN) as a sublingual drug.'
+        'Glyceryl trinitrate (GTN) is a classic sublingual drug.'
     },
 
     {
@@ -1118,7 +1108,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 1,
       explanation:
-        'The source describes rectal administration as an option when oral administration is difficult because of recurrent vomiting.'
+        'Rectal administration is an option when oral administration is difficult because of recurrent vomiting.'
     },
 
     {
@@ -1131,7 +1121,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 0,
       explanation:
-        'The source states that highly lipid-soluble drugs can be applied to the skin for slow and prolonged absorption.'
+        'Highly lipid-soluble drugs can be applied to the skin for slow and prolonged absorption.'
     },
 
     {
@@ -1157,7 +1147,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 0,
       explanation:
-        'The source attributes rapid absorption to the vast surface area of the alveoli.'
+        'Rapid absorption is due to the vast surface area of the alveoli.'
     },
 
     {
@@ -1170,7 +1160,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 0,
       explanation:
-        'The source states that drugs administered nasally can bypass digestive juices and the liver.'
+        'Drugs administered nasally can bypass digestive juices and the liver.'
     },
 
     {
@@ -1209,7 +1199,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 0,
       explanation:
-        'The source describes subcutaneous tissue as less vascular, resulting in slower absorption than intramuscular administration.'
+        'Subcutaneous tissue is less vascular, resulting in slower absorption than intramuscular administration.'
     },
 
     {
@@ -1222,7 +1212,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 0,
       explanation:
-        'The source notes that vasoconstriction in shock can delay subcutaneous absorption.'
+        'Vasoconstriction in shock can delay subcutaneous absorption.'
     },
 
     {
@@ -1248,7 +1238,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 3,
       explanation:
-        'The source states that intravenous administration has 100% bioavailability.'
+        'Intravenous administration has 100% bioavailability.'
     },
 
     {
@@ -1261,7 +1251,7 @@ export const routesOfDrugAdministrationLesson = {
       ],
       answer: 0,
       explanation:
-        'The source describes intravenous administration as allowing titration when the response can be accurately measured and the drug is short acting.'
+        'Intravenous administration allows titration when the response can be accurately measured and the drug is short acting.'
     },
 
     {

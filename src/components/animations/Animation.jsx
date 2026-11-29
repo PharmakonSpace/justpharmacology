@@ -1,31 +1,34 @@
-import DrugReceptor from './DrugReceptor';
-import ADME from './ADME';
-import AgonistAntagonist from './AgonistAntagonist';
-import AbsorptionAnimation from './AbsorptionAnimation';
-import Spikes from './spikes';
-import Soler from './soler';
-import Biopsychosocial from './biopsychosocial';
-import CarlRogers from './CarlRogers';
-import PsychologicalFirstAid from './PsychologicalFirstAid';
-import ClinicalCommunicationAnimation from './ClinicalCommunicationAnimation';
-import ClinicalReflectiveLogAnimation from './ClinicalReflectiveLogAnimation';
-import HumanVisionAnimation from './HumanVisionAnimation';
-import ClinicalCommunicationNoiseAnimation from './ClinicalCommunicationNoiseAnimation';
-import ClinicalQuestioningTrapsAnimation from './ClinicalQuestioningTrapsAnimation';
-import AnatomicalPositionPlanesAnimation from './AnatomicalPositionPlanesAnimation';
-import HearingStructureAndPhysiologyAnimation from './HearingStructureAndPhysiologyAnimation';
-import StressAppraisalCopingAnimation from './StressAppraisalCopingAnimation';
-import HealthBeliefModelAnimation from './HealthBeliefModelAnimation';
-import PersonalityAndHealthAnimation from './PersonalityAndHealthAnimation';
-import PsychologicalDisordersInHealthcareAnimation from './PsychologicalDisordersInHealthcareAnimation';
-import IllnessPerceptionAndPainAnimation from './IllnessPerceptionAndPainAnimation';
-import HealthMotivationAndBehaviorChangeAnimation from './HealthMotivationAndBehaviorChangeAnimation';
-import MindBodyIllnessPerceptionAnimation from './MindBodyIllnessPerceptionAnimation';
-import ClinicalDocumentationEthicsAnimation from './ClinicalDocumentationEthicsAnimation';
-import TranstheoreticalModelAdherenceAnimation from './TranstheoreticalModelAdherenceAnimation';
+import { lazy, Suspense } from 'react';
+import '../../styles/animation.css';
 
+// Each simulator is downloaded only when it is opened.
+const DrugReceptor = lazy(() => import('./DrugReceptor'));
+const ADME = lazy(() => import('./ADME'));
+const AgonistAntagonist = lazy(() => import('./AgonistAntagonist'));
+const AbsorptionAnimation = lazy(() => import('./AbsorptionAnimation'));
+const Spikes = lazy(() => import('./spikes'));
+const Soler = lazy(() => import('./soler'));
+const Biopsychosocial = lazy(() => import('./biopsychosocial'));
+const CarlRogers = lazy(() => import('./CarlRogers'));
+const PsychologicalFirstAid = lazy(() => import('./PsychologicalFirstAid'));
+const ClinicalCommunicationAnimation = lazy(() => import('./ClinicalCommunicationAnimation'));
+const ClinicalReflectiveLogAnimation = lazy(() => import('./ClinicalReflectiveLogAnimation'));
+const HumanVisionAnimation = lazy(() => import('./HumanVisionAnimation'));
+const ClinicalCommunicationNoiseAnimation = lazy(() => import('./ClinicalCommunicationNoiseAnimation'));
+const ClinicalQuestioningTrapsAnimation = lazy(() => import('./ClinicalQuestioningTrapsAnimation'));
+const AnatomicalPositionPlanesAnimation = lazy(() => import('./AnatomicalPositionPlanesAnimation'));
+const HearingStructureAndPhysiologyAnimation = lazy(() => import('./HearingStructureAndPhysiologyAnimation'));
+const StressAppraisalCopingAnimation = lazy(() => import('./StressAppraisalCopingAnimation'));
+const HealthBeliefModelAnimation = lazy(() => import('./HealthBeliefModelAnimation'));
+const PersonalityAndHealthAnimation = lazy(() => import('./PersonalityAndHealthAnimation'));
+const PsychologicalDisordersInHealthcareAnimation = lazy(() => import('./PsychologicalDisordersInHealthcareAnimation'));
+const IllnessPerceptionAndPainAnimation = lazy(() => import('./IllnessPerceptionAndPainAnimation'));
+const HealthMotivationAndBehaviorChangeAnimation = lazy(() => import('./HealthMotivationAndBehaviorChangeAnimation'));
+const MindBodyIllnessPerceptionAnimation = lazy(() => import('./MindBodyIllnessPerceptionAnimation'));
+const ClinicalDocumentationEthicsAnimation = lazy(() => import('./ClinicalDocumentationEthicsAnimation'));
+const TranstheoreticalModelAdherenceAnimation = lazy(() => import('./TranstheoreticalModelAdherenceAnimation'));
 
-export default function Animation({ type }) {
+function pickAnimation(type) {
   const normalizedType = type ? type.toLowerCase().trim() : '';
 
   if (normalizedType === 'absorption') return <AbsorptionAnimation />;
@@ -166,4 +169,12 @@ export default function Animation({ type }) {
   }
 
   return <DrugReceptor />;
+}
+
+export default function Animation({ type }) {
+  return (
+    <Suspense fallback={<div className="page-loading" role="status">Loading simulator…</div>}>
+      {pickAnimation(type)}
+    </Suspense>
+  );
 }

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Inter, Segoe UI, Arial, sans-serif">
+<rect width="1200" height="760" fill="#f8fafc"/>
+<rect x="300" y="20" width="600" height="60" rx="12" fill="#102a3a" stroke="none" stroke-width="1.5"/>
+<text x="600" y="59" font-size="24" fill="#fff" font-weight="800" text-anchor="middle">ROUTES OF DRUG ADMINISTRATION</text>
+<path d="M600 80V105M230 125V105H800V125" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="60" y="125" width="340" height="75" rx="12" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<text x="230" y="156" font-size="20" fill="#fff" font-weight="800" text-anchor="middle">1. LOCAL ROUTES</text>
+<text x="230" y="182" font-size="15" fill="#e6fffb" font-weight="400" text-anchor="middle">Action at a localized, accessible site</text>
+<rect x="440" y="125" width="720" height="75" rx="12" fill="#1d4ed8" stroke="none" stroke-width="1.5"/>
+<text x="800" y="156" font-size="20" fill="#fff" font-weight="800" text-anchor="middle">2. SYSTEMIC ROUTES</text>
+<text x="800" y="182" font-size="15" fill="#e0edff" font-weight="400" text-anchor="middle">Drug enters the bloodstream and is distributed</text>
+<path d="M230 200V235" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="40" y="235" width="380" height="500" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+<rect x="40" y="235" width="380" height="48" rx="12" fill="#0f766e" stroke="none" stroke-width="1.5"/>
+<text x="230.0" y="266" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">Topical, injection, arterial</text>
+<text x="230.0" y="315" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Topical: skin, eye, ear</text>
+<text x="230.0" y="355" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Topical mucosa</text>
+<text x="230.0" y="377" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">nose, mouth/throat, vagina, anal canal</text>
+<text x="230.0" y="417" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Intra-articular</text>
+<text x="230.0" y="439" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">into a joint</text>
+<text x="230.0" y="479" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Infiltration / perineural</text>
+<text x="230.0" y="501" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">around a nerve or wound</text>
+<text x="230.0" y="541" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Intrathecal</text>
+<text x="230.0" y="563" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">subarachnoid space</text>
+<text x="230.0" y="603" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Retrobulbar</text>
+<text x="230.0" y="625" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">behind the eyeball</text>
+<text x="230.0" y="665" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Local arterial supply</text>
+<text x="230.0" y="687" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">e.g. angiographic contrast</text>
+<path d="M800 200V218M525 235V218H1075V235M708 218V235M891 218V235" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="440" y="235" width="170" height="500" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<rect x="440" y="235" width="170" height="48" rx="12" fill="#15803d" stroke="none" stroke-width="1.5"/>
+<text x="525.0" y="266" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">Enteral</text>
+<text x="525.0" y="315" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Oral</text>
+<text x="525.0" y="355" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Rectal</text>
+<rect x="623" y="235" width="170" height="500" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<rect x="623" y="235" width="170" height="48" rx="12" fill="#b45309" stroke="none" stroke-width="1.5"/>
+<text x="708.0" y="266" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">Mucosal</text>
+<text x="708.0" y="315" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Sublingual</text>
+<text x="708.0" y="355" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Buccal</text>
+<text x="708.0" y="395" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Nasal</text>
+<rect x="806" y="235" width="170" height="235" rx="12" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.5"/>
+<rect x="806" y="235" width="170" height="48" rx="12" fill="#7e22ce" stroke="none" stroke-width="1.5"/>
+<text x="891" y="266" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">Respiratory</text>
+<text x="891" y="325" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Inhalational</text>
+<rect x="806" y="500" width="170" height="235" rx="12" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="806" y="500" width="170" height="48" rx="12" fill="#b91c1c" stroke="none" stroke-width="1.5"/>
+<text x="891" y="531" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">Transdermal</text>
+<text x="891" y="590" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Patch / system</text>
+<path d="M891 470V500" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="990" y="235" width="170" height="500" rx="12" fill="#eff6ff" stroke="#1e40af" stroke-width="1.5"/>
+<rect x="990" y="235" width="170" height="48" rx="12" fill="#1e40af" stroke="none" stroke-width="1.5"/>
+<text x="1075.0" y="266" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">Parenteral</text>
+<text x="1075.0" y="315" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Intravenous</text>
+<text x="1075.0" y="337" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">needle about 25°</text>
+<text x="1075.0" y="377" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Intramuscular</text>
+<text x="1075.0" y="399" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">needle about 90°</text>
+<text x="1075.0" y="439" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Subcutaneous</text>
+<text x="1075.0" y="461" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">needle about 45°</text>
+<text x="1075.0" y="501" font-size="17" fill="#0f172a" font-weight="600" text-anchor="middle">Intradermal</text>
+<text x="1075.0" y="523" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">needle about 10–15°</text>
+</svg>

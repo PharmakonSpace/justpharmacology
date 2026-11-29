@@ -18,6 +18,8 @@ import {
 import { modules } from '../../data/pharmacology/module-registry.js';
 import { categories } from '../../data/categories.js';
 
+const PAGE_SIZE = 24;
+
 export default function RapidRevisionView() {
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -199,6 +201,10 @@ export default function RapidRevisionView() {
     });
   }, [allCards, selectedModule, selectedChapter, searchQuery]);
 
+  // Show cards in small batches; start again whenever the filters change.
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  useEffect(() => setVisibleCount(PAGE_SIZE), [selectedModule, selectedChapter, searchQuery]);
+
   // Copy card text to clipboard
   const handleCopyCard = (card) => {
     const copyContent = card.term && card.definition
@@ -306,30 +312,6 @@ export default function RapidRevisionView() {
           </div>
 
           {/* Chapter Quick Pills for One-Click Filtering */}
-          <div className="rev-chapter-chips">
-            <button
-              type="button"
-              className={`rev-chip ${selectedChapter === 'all' ? 'active' : ''}`}
-              onClick={() => setSelectedChapter('all')}
-            >
-              All Chapters
-              <span className="rev-chip-count">
-                {availableChapters.reduce((acc, c) => acc + c.cardCount, 0)}
-              </span>
-            </button>
-
-            {availableChapters.map((ch) => (
-              <button
-                key={ch.id}
-                type="button"
-                className={`rev-chip ${selectedChapter === ch.id ? 'active' : ''}`}
-                onClick={() => setSelectedChapter(ch.id)}
-              >
-                <span className="rev-chip-title">{ch.title}</span>
-                <span className="rev-chip-count">{ch.cardCount}</span>
-              </button>
-            ))}
-          </div>
         </div>
 
         {/* Row 4: Status, Active Filters, and Reset Bar */}
@@ -412,8 +394,9 @@ export default function RapidRevisionView() {
           </button>
         </div>
       ) : (
+        <>
         <div className="revision-grid">
-          {filteredCards.map((card) => (
+          {filteredCards.slice(0, visibleCount).map((card) => (
             <div className="revision-card rev-enhanced-card" key={card.id}>
               {/* Card Meta Header */}
               <div className="rev-card-top">
@@ -480,6 +463,14 @@ export default function RapidRevisionView() {
             </div>
           ))}
         </div>
+          {visibleCount < filteredCards.length && (
+            <div className="load-more">
+              <button type="button" className="btn primary" onClick={() => setVisibleCount((n) => n + PAGE_SIZE)}>
+                Show more ({filteredCards.length - visibleCount} left)
+              </button>
+            </div>
+          )}
+        </>
       )}
     </div>
   );
