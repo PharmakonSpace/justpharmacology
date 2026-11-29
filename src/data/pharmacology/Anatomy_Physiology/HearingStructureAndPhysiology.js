@@ -415,7 +415,7 @@ The ossicles do more than simply connect the tympanic membrane to the inner ear.
 
 Their arrangement provides a mechanical advantage that increases the pressure delivered to the oval window.
 
-The source describes this as approximately a 20-fold amplification of force.
+This is approximately a 20-fold amplification of force.
 
 This mechanical advantage is important because the vibration is transferred from an air-filled environment into the fluid-filled inner ear.
 

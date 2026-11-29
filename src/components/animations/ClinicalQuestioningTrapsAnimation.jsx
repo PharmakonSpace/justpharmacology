@@ -153,7 +153,7 @@ export default function ClinicalQuestioningTrapsAnimation() {
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(170px, 100%), 1fr))',
           gap: '8px',
           marginBottom: '20px',
         }}
@@ -308,7 +308,7 @@ export default function ClinicalQuestioningTrapsAnimation() {
       </div>
 
       {/* Clinical Impact & Safe Collaborative Pivot */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px', marginBottom: '18px' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '14px', marginBottom: '18px' }}>
         <div style={{ padding: '14px', borderRadius: '10px', background: '#fef2f2', border: '1px solid #fecaca' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '6px' }}>
             <XCircle size={16} color="#dc2626" />
@@ -346,7 +346,7 @@ export default function ClinicalQuestioningTrapsAnimation() {
           <span style={{ fontSize: '11.5px', color: '#64748b' }}>Active Patient Participation Architecture</span>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '10px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: '10px' }}>
           {[
             {
               step: '1. ASK',

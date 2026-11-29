@@ -178,7 +178,7 @@ export default function ClinicalCommunicationAnimation() {
       {/* ────────────────── MODULE 1: LINEAR VS CIRCULAR TRANSACTIONAL ────────────────── */}
       {activeMode === 'linear' && (
         <div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '16px', marginBottom: '20px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '16px', marginBottom: '20px' }}>
             {/* Linear Model Box */}
             <div
               style={{
@@ -450,7 +450,7 @@ export default function ClinicalCommunicationAnimation() {
           <span style={{ fontSize: '12px', fontWeight: '800', color: '#0f766e', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
             Person-Centered Sequential Chain
           </span>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '8px', margin: '12px 0 20px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(180px, 100%), 1fr))', gap: '8px', margin: '12px 0 20px' }}>
             {[
               { num: '1', title: 'Mutual Understanding', sub: 'Shared reality on diagnosis & lived experience' },
               { num: '2', title: 'Therapeutic Relationship', sub: 'Built on psychological safety & respect' },
@@ -483,7 +483,7 @@ export default function ClinicalCommunicationAnimation() {
             <span style={{ fontSize: '12px', fontWeight: '800', color: '#334155', textTransform: 'uppercase' }}>
               The Five Behavioral Pillars of Person-Centered Practice
             </span>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '8px', marginTop: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(160px, 100%), 1fr))', gap: '8px', marginTop: '10px' }}>
               {[
                 { letter: 'R', name: 'Respect', desc: 'Unconditional positive regard for lived patient context without judgment.' },
                 { letter: 'E', name: 'Empathy', desc: 'Feeling with the patient from their perspective, distinct from detached pity.' },
@@ -620,7 +620,7 @@ export default function ClinicalCommunicationAnimation() {
           <span style={{ fontSize: '12px', fontWeight: '800', color: '#475569', textTransform: 'uppercase' }}>
             Tuckman &amp; Jensen Clinical Team Progression
           </span>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '8px', margin: '14px 0' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(170px, 100%), 1fr))', gap: '8px', margin: '14px 0' }}>
             {[
               { stage: 'Forming', icon: '👋', tag: 'Orientation', desc: 'Polite acquaintance, clarifying specialties and patient assignment.' },
               { stage: 'Storming', icon: '⚡', tag: 'Necessary Friction', desc: 'Disagreement over clinical protocols, authority, and ego boundaries.' },

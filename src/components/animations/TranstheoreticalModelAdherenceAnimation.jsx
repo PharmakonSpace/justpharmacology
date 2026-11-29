@@ -237,7 +237,7 @@ export default function TranstheoreticalModelAdherenceAnimation() {
             <div style={{ fontSize: '13.5px', fontWeight: '700', color: '#0f172a', marginBottom: '10px' }}>
               Patient Voice: {stage.patientQuote}
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', gap: '10px' }}>
               <div style={{ background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '10px', padding: '11px' }}>
                 <div style={{ fontSize: '11.5px', fontWeight: '800', color: '#b91c1c', marginBottom: '3px' }}>
                   CLINICAL PITFALL
@@ -262,7 +262,7 @@ export default function TranstheoreticalModelAdherenceAnimation() {
       {/* TAB 2: Motivational Interviewing & OARS */}
       {activeTab === 'mi' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(145px, 1fr))', gap: '8px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(145px, 100%), 1fr))', gap: '8px' }}>
             {[
               { k: 'P', t: 'Partnership', d: 'Collaborate rather than dictate' },
               { k: 'A', t: 'Acceptance', d: 'Respect autonomy & choice' },
@@ -365,7 +365,7 @@ export default function TranstheoreticalModelAdherenceAnimation() {
             <div style={{ fontSize: '12.5px', fontWeight: '800', color: '#5b21b6', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Sparkles size={15} /> Ellis’s REBT ABCDE Framework (Distinguish from OARS)
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))', gap: '8px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(175px, 100%), 1fr))', gap: '8px' }}>
               {ABCDE_STEPS.map((st) => (
                 <div key={st.letter} style={{ background: '#ffffff', border: '1px solid #e9d5ff', borderRadius: '8px', padding: '9px 11px' }}>
                   <div style={{ fontSize: '12px', fontWeight: '800', color: '#6d28d9', marginBottom: '2px' }}>

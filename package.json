@@ -5,18 +5,19 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3000",
-    "build": "node scripts/generate-sitemap.js && vite build",
+    "build": "node scripts/generate-sitemap.js && vite build && node scripts/prerender.js",
     "sitemap": "node scripts/generate-sitemap.js",
     "lint": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port 3000"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "vite": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "lucide-react": "latest",
-    "react-router-dom": "latest"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "lucide-react": "^1.84.0"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "vite": "^8.4.0",
+    "@vitejs/plugin-react": "^6.3.0"
+  }
 }

@@ -94,7 +94,9 @@ export default function Breadcrumbs({ customItems, className = '', showHomeIcon 
 /**
  * Helper to dynamically generate the hierarchy based on routes and parameters
  */
-function getDynamicBreadcrumbItems(pathname, params, searchParams) {
+function getDynamicBreadcrumbItems(rawPath, params, searchParams) {
+  // Some hosts add a trailing slash to prerendered pages.
+  const pathname = rawPath.replace(/(.)\/+$/, '$1');
   const items = [
     {
       label: 'Home',
@@ -122,7 +124,7 @@ function getDynamicBreadcrumbItems(pathname, params, searchParams) {
         });
       }
 
-      if (lesson.topic) {
+      if (lesson.topic && lesson.topic !== category?.name) {
         items.push({
           label: lesson.topic,
           to: category ? `/learn?category=${category.id}` : '/learn',

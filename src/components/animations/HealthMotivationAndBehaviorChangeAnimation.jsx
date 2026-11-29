@@ -252,7 +252,7 @@ export default function HealthMotivationAndBehaviorChangeAnimation() {
             </button>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '10px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(210px, 100%), 1fr))', gap: '10px' }}>
             {SDT_NEEDS.map((need) => {
               const active = selectedNeeds.includes(need.id);
               return (
@@ -332,7 +332,7 @@ export default function HealthMotivationAndBehaviorChangeAnimation() {
       {/* TAB 2: Protection Motivation Theory */}
       {activeTab === 'pmt' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', gap: '12px' }}>
             <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '14px' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '13px', fontWeight: '800', color: '#dc2626', marginBottom: '6px' }}>
                 <span>Threat Appraisal (Severity &amp; Vulnerability)</span>
@@ -407,7 +407,7 @@ export default function HealthMotivationAndBehaviorChangeAnimation() {
       {/* TAB 3: HAPA & Implementation Intentions */}
       {activeTab === 'hapa' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))', gap: '8px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(175px, 100%), 1fr))', gap: '8px' }}>
             {HAPA_PHASES.map((step) => {
               const active = step.id === activeHapa;
               return (
@@ -469,7 +469,7 @@ export default function HealthMotivationAndBehaviorChangeAnimation() {
               </div>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '10px', marginBottom: '8px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', gap: '10px', marginBottom: '8px' }}>
               <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderRadius: '8px', padding: '10px 12px', fontSize: '12.5px' }}>
                 <strong style={{ color: '#0284c7' }}>CUE:</strong> {currentPlan.cue}
               </div>

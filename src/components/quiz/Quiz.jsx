@@ -1,18 +1,22 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, XCircle, Award, RotateCcw, ArrowRight, BookOpen, Sparkles, Check } from 'lucide-react';
+import { CheckCircle2, XCircle, Award, RotateCcw, ArrowRight, BookOpen } from 'lucide-react';
+import { shuffleOptions } from '../../utils/format';
 
-export default function Quiz({ questions = [], title, onResetCategory }) {
+export default function Quiz({ questions: source, onResetCategory }) {
   const [i, setI] = useState(0);
   const [selected, setSelected] = useState(null);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
   const [answersHistory, setAnswersHistory] = useState([]);
+  const [attempt, setAttempt] = useState(0);
+  // Answer positions are reshuffled for every attempt so they cannot be guessed.
+  const questions = useMemo(() => (source || []).map(shuffleOptions), [source, attempt]);
 
   if (!questions.length) {
     return (
       <div className="empty">
-        <BookOpen size={36} style={{ color: '#16807d', marginBottom: '12px' }} />
+        <BookOpen size={36} style={{ color: '#0f766e', marginBottom: '12px' }} />
         <h3>No quiz questions available for this selection</h3>
         <p>Try switching to another category or practice all questions across the curriculum.</p>
         {onResetCategory && (
@@ -30,6 +34,7 @@ export default function Quiz({ questions = [], title, onResetCategory }) {
     setSelected(null);
     setDone(false);
     setAnswersHistory([]);
+    setAttempt((n) => n + 1);
   };
 
   const currentQ = questions[i];
@@ -69,7 +74,7 @@ export default function Quiz({ questions = [], title, onResetCategory }) {
     const accuracy = Math.round((score / questions.length) * 100);
     let gradeTitle = 'Pharmacology Scholar';
     let gradeDesc = 'Exceptional mastery across foundational and clinical pharmacology concepts!';
-    let gradeColor = '#16807d';
+    let gradeColor = '#0f766e';
 
     if (accuracy < 60) {
       gradeTitle = 'Building Knowledge';

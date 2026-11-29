@@ -114,7 +114,7 @@ export default function HumanVisionAnimation() {
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(160px, 100%), 1fr))',
           gap: '8px',
           marginBottom: '20px',
         }}
@@ -411,7 +411,7 @@ export default function HumanVisionAnimation() {
           </div>
 
           {/* Accommodation Mechanics Cards */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px', marginTop: '16px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '14px', marginTop: '16px' }}>
             <div style={{ padding: '14px', borderRadius: '10px', background: '#f0f9ff', border: '1px solid #bae6fd' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '6px' }}>
                 <CheckCircle2 size={16} color="#0284c7" />
@@ -502,7 +502,7 @@ export default function HumanVisionAnimation() {
               <span style={{ fontSize: '11.5px', color: '#94a3b8' }}>Step {cascadeStep + 1} of 4</span>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '8px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(140px, 100%), 1fr))', gap: '8px' }}>
               {[
                 {
                   step: 0,

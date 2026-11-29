@@ -391,7 +391,7 @@ export default function BiopsychosocialAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(180px, 100%), 1fr))',
               gap: '10px',
               marginBottom: '18px'
             }}
@@ -462,7 +462,7 @@ export default function BiopsychosocialAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))',
               gap: '16px',
               background: '#f8fafc',
               border: '1px solid #e2e8f0',
@@ -748,7 +748,7 @@ export default function BiopsychosocialAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
               gap: '14px'
             }}
           >
@@ -846,7 +846,7 @@ export default function BiopsychosocialAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(240px, 100%), 1fr))',
               gap: '12px',
               marginBottom: '16px'
             }}

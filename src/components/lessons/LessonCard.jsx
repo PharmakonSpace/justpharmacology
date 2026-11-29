@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Clock, ChevronRight, Sparkles } from 'lucide-react';
 import { isComplete } from '../../utils/progress';
 import { isLessonNew } from '../../utils/contentUtils';
+import { readTime } from '../../utils/format';
 
 export default function LessonCard({ lesson }) {
   const isNew = isLessonNew(lesson);
@@ -24,7 +25,7 @@ export default function LessonCard({ lesson }) {
       <p>{lesson.description}</p>
       <div className="card-meta">
         <span>
-          <Clock size={15} /> {lesson.time} min
+          <Clock size={15} /> {readTime(lesson.time)}
         </span>
         <span className="start-link">
           Start <ChevronRight size={16} />

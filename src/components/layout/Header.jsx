@@ -1,118 +1,88 @@
-import { Link, useLocation } from 'react-router-dom';
-import { Search, Menu, X, Sparkles, Play } from 'lucide-react';
-import { useState } from 'react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Search, Menu, X, Play } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+
+const YOUTUBE_SUBSCRIBE_URL = 'https://www.youtube.com/@JustPharmacology?sub_confirmation=1';
+
+const LINKS = [
+  ['/learn', 'Learn'],
+  ['/animations', 'Animations'],
+  ['/videos', 'Videos'],
+  ['/revision', 'Revision'],
+  ['/quiz', 'Quiz'],
+  ['/about', 'About'],
+];
 
 export default function Header() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  const headerRef = useRef(null);
+  const buttonRef = useRef(null);
 
-  const closeMenu = () => setOpen(false);
+  // Close the menu after any navigation.
+  useEffect(() => setOpen(false), [location.pathname, location.search]);
 
-  const YOUTUBE_SUBSCRIBE_URL = 'https://www.youtube.com/@JustPharmacology?sub_confirmation=1';
+  // Close on Escape or a tap outside the header.
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        setOpen(false);
+        buttonRef.current?.focus();
+      }
+    };
+    const onPointer = (e) => {
+      if (!headerRef.current?.contains(e.target)) setOpen(false);
+    };
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('pointerdown', onPointer);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.removeEventListener('pointerdown', onPointer);
+    };
+  }, [open]);
 
   return (
-    <header className="header">
+    <header className="header" ref={headerRef}>
       <div className="container nav">
-        <Link className="brand" to="/" onClick={closeMenu}>
-          <span className="logo">JP</span>
+        <Link className="brand" to="/" onClick={() => setOpen(false)}>
+          <span className="logo" aria-hidden="true">JP</span>
           <span>Just Pharmacology</span>
         </Link>
 
-        {/* Quick mobile action for YouTube subscribe & hamburger toggle */}
-        <div className="mobile-header-actions">
-          <a
-            href={YOUTUBE_SUBSCRIBE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="yt-subscribe-badge yt-badge-compact"
-            title="Subscribe to Just Pharmacology on YouTube"
-            aria-label="Subscribe to Just Pharmacology on YouTube"
-            id="mobile-yt-subscribe-btn"
+        <button
+          ref={buttonRef}
+          type="button"
+          className="menu"
+          onClick={() => setOpen((v) => !v)}
+          aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={open}
+          aria-controls="main-navigation"
+        >
+          {open ? <X size={24} /> : <Menu size={24} />}
+        </button>
+
+        <nav id="main-navigation" className={open ? 'navlinks open' : 'navlinks'} aria-label="Main">
+          {LINKS.map(([to, label]) => (
+            <NavLink key={to} to={to} onClick={() => setOpen(false)} className={({ isActive }) => (isActive ? 'active-nav' : '')}>
+              {label}
+            </NavLink>
+          ))}
+          <NavLink
+            to="/search"
+            onClick={() => setOpen(false)}
+            className={({ isActive }) => `search-nav-link ${isActive ? 'active-nav' : ''}`}
+            aria-label="Search lessons"
           >
+            <Search size={17} />
+            <span className="mobile-search-text">Search</span>
+          </NavLink>
+          <a href={YOUTUBE_SUBSCRIBE_URL} target="_blank" rel="noopener noreferrer" className="yt-subscribe-badge">
             <span className="yt-badge-play-icon">
-              <Play size={10} fill="#ffffff" color="#ffffff" />
+              <Play size={11} fill="#ffffff" color="#ffffff" />
             </span>
             <span className="yt-badge-text">Subscribe</span>
           </a>
-          <button
-            className="menu"
-            onClick={() => setOpen(!open)}
-            aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
-            id="mobile-menu-toggle-btn"
-          >
-            {open ? <X size={24} /> : <Menu size={24} />}
-          </button>
-        </div>
-
-        <nav className={open ? 'navlinks open' : 'navlinks'}>
-          <Link
-            to="/learn"
-            onClick={closeMenu}
-            className={location.pathname === '/learn' ? 'active-nav' : ''}
-          >
-            <span>Learn</span>
-            <span className="header-new-tag">
-              <Sparkles size={10} /> New
-            </span>
-          </Link>
-          <Link
-            to="/animations"
-            onClick={closeMenu}
-            className={location.pathname === '/animations' ? 'active-nav' : ''}
-          >
-            Animations
-          </Link>
-          <Link
-            to="/videos"
-            onClick={closeMenu}
-            className={location.pathname === '/videos' ? 'active-nav' : ''}
-          >
-            Videos
-          </Link>
-          <Link
-            to="/revision"
-            onClick={closeMenu}
-            className={location.pathname === '/revision' ? 'active-nav' : ''}
-          >
-            Rapid Revision
-          </Link>
-          <Link
-            to="/quiz"
-            onClick={closeMenu}
-            className={location.pathname === '/quiz' ? 'active-nav' : ''}
-          >
-            Quiz
-          </Link>
-          
-          <div className="nav-search-and-yt-group">
-            <Link
-              to="/search"
-              onClick={closeMenu}
-              className={`search-nav-link ${location.pathname === '/search' ? 'active-nav' : ''}`}
-              aria-label="Search lessons and topics"
-              title="Search lessons and topics"
-              id="header-search-nav-link"
-            >
-              <Search size={17} />
-              <span className="mobile-search-text">Search</span>
-            </Link>
-            
-            <a
-              href={YOUTUBE_SUBSCRIBE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="yt-subscribe-badge desktop-yt-badge"
-              title="Subscribe to Just Pharmacology on YouTube channel"
-              aria-label="Subscribe to Just Pharmacology on YouTube channel"
-              onClick={closeMenu}
-              id="header-yt-subscribe-badge"
-            >
-              <span className="yt-badge-play-icon">
-                <Play size={11} fill="#ffffff" color="#ffffff" />
-              </span>
-              <span className="yt-badge-text">Subscribe</span>
-            </a>
-          </div>
         </nav>
       </div>
     </header>

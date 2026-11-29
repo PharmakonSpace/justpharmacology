@@ -323,7 +323,7 @@ export default function PsychologicalFirstAidAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(130px, 100%), 1fr))',
               gap: '8px',
               background: '#ffffff',
               border: '1px solid #cbd5e1',
@@ -446,7 +446,7 @@ export default function PsychologicalFirstAidAnimation() {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '12px' }}>
             {/* False Reassurance */}
             <div
               style={{

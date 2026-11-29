@@ -251,7 +251,7 @@ export default function ClinicalDocumentationEthicsAnimation() {
             })}
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(230px, 100%), 1fr))', gap: '12px' }}>
             <div style={{ background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '12px', padding: '14px' }}>
               <div style={{ fontSize: '12px', fontWeight: '800', color: '#b91c1c', marginBottom: '4px', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
                 <FileWarning size={14} /> AVOID PEJORATIVE LABEL
@@ -429,7 +429,7 @@ export default function ClinicalDocumentationEthicsAnimation() {
             <div style={{ fontSize: '12.5px', fontWeight: '800', color: '#0f172a', marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <Sparkles size={15} color="#0284c7" /> Safe Discharge Summary Checklist (5 Essential Handover Pillars)
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '8px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(180px, 100%), 1fr))', gap: '8px' }}>
               {DISCHARGE_PILLARS.map((d) => (
                 <div
                   key={d.key}

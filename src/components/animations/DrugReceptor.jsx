@@ -1,5 +1,4 @@
 import { useState } from "react";
-import "../../styles/animation.css";
 
 const steps = [
   {

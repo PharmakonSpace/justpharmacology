@@ -267,7 +267,7 @@ export default function HealthBeliefModelAnimation() {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))',
             gap: '16px'
           }}
         >
@@ -485,7 +485,7 @@ export default function HealthBeliefModelAnimation() {
               {activeCase.patientQuote}
             </blockquote>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(190px, 100%), 1fr))', gap: '10px' }}>
               {activeCase.options.map((opt) => {
                 const chosen = chosenOption === opt.id;
                 return (
@@ -585,7 +585,7 @@ export default function HealthBeliefModelAnimation() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))',
               gap: '10px'
             }}
           >

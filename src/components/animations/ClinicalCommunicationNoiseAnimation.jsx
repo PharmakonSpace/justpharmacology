@@ -326,7 +326,7 @@ export default function ClinicalCommunicationNoiseAnimation() {
           </div>
 
           {/* Two-Column: Intended Message vs Decoded Outcome */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '16px', marginBottom: '20px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '16px', marginBottom: '20px' }}>
             {/* Sender / Intended */}
             <div style={{ padding: '16px', borderRadius: '12px', background: '#f8fafc', border: '1px solid #cbd5e1' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '8px' }}>
@@ -373,7 +373,7 @@ export default function ClinicalCommunicationNoiseAnimation() {
               </span>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', gap: '10px' }}>
               {NOISE_VECTORS.map((v) => {
                 const isActive = activeNoises[v.id];
                 return (
@@ -453,7 +453,7 @@ export default function ClinicalCommunicationNoiseAnimation() {
 
       {/* ----------------- TAB 2: SIX NOISE VECTORS ANALYSIS ----------------- */}
       {activeTab === 'vectors' && (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '14px' }}>
           {[
             {
               title: 'Vector 1: Language & Encoding Noise',
@@ -558,7 +558,7 @@ export default function ClinicalCommunicationNoiseAnimation() {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: '12px' }}>
             {[
               {
                 step: '1',

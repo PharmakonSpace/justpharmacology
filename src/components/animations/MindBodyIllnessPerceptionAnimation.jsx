@@ -301,7 +301,7 @@ export default function MindBodyIllnessPerceptionAnimation() {
             })}
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '12px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(230px, 100%), 1fr))', gap: '12px' }}>
             <div style={{ background: '#fef2f2', border: '1px solid #fecaca', borderRadius: '12px', padding: '14px' }}>
               <div style={{ fontSize: '12px', fontWeight: '800', color: '#b91c1c', marginBottom: '4px' }}>
                 PATIENT REPRESENTATION ({activeCase.dimension})

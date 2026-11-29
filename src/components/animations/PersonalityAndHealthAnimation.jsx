@@ -343,7 +343,7 @@ export default function PersonalityAndHealthAnimation() {
             <div style={{ fontStyle: 'italic', fontSize: '13px', color: '#1e293b', marginBottom: '12px' }}>
               {locusObj.belief}
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', gap: '10px' }}>
               <div style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '8px', padding: '10px', fontSize: '12.5px', color: '#1e293b' }}>
                 <strong style={{ color: '#15803d' }}>Clinical Strength:</strong> {locusObj.strength}
               </div>
@@ -357,7 +357,7 @@ export default function PersonalityAndHealthAnimation() {
             <div style={{ fontWeight: '800', fontSize: '12.5px', color: '#0f172a', marginBottom: '6px' }}>
               Historical Type A–D Behavior Concepts (Evidence & Limits)
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '8px', fontSize: '12px', color: '#334155' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: '8px', fontSize: '12px', color: '#334155' }}>
               <div style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '8px', padding: '9px' }}>
                 <strong>Type A / B:</strong> Historical time-urgency vs. relaxed patterns; not diagnoses or guaranteed predictors.
               </div>
@@ -422,7 +422,7 @@ export default function PersonalityAndHealthAnimation() {
               {activeScenario.patientStatement}
             </blockquote>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '10px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(230px, 100%), 1fr))', gap: '10px' }}>
               {activeScenario.responses.map((resp) => {
                 const chosen = chosenReply === resp.id;
                 return (

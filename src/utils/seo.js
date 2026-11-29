@@ -12,9 +12,9 @@ export const DEFAULT_SEO = {
     'Interactive pharmacology learning platform featuring structured lessons, mechanism animations, quizzes, and rapid revision. Free educational initiative inspired by Dr. Manoj Goyal.',
   defaultKeywords:
     'pharmacology, pharmacokinetics, pharmacodynamics, drug receptors, drug absorption, bioavailability, clinical pharmacology, healthcare psychology, SPIKES protocol, Dr. Manoj Goyal, GPAT, USMLE, NCLEX pharmacology, pharmacy lectures',
-  defaultImage: 'https://justpharmacology.com/og-image.svg',
-  author: 'Dr. Manoj Goyal & Just Pharmacology Educational Initiative',
-  themeColor: '#0d9488',
+  defaultImage: 'https://justpharmacology.com/og-image.png',
+  author: 'Just Pharmacology',
+  themeColor: '#0f766e',
 };
 
 /**
@@ -101,7 +101,8 @@ export function usePageSEO({
     document.title = fullTitle;
 
     // 2. Canonical URL
-    const baseUrl = window.location.origin || DEFAULT_SEO.siteUrl;
+    // Always point at the public domain, so preview deployments are not indexed as copies.
+    const baseUrl = DEFAULT_SEO.siteUrl;
     const currentPath = canonicalPath || window.location.pathname;
     const canonicalUrl = `${baseUrl}${currentPath}`;
     setLinkTag('canonical', canonicalUrl);
@@ -174,10 +175,8 @@ export function buildLessonSchema(lesson, canonicalUrl) {
     learningResourceType: 'Lesson',
     teaches: [lesson.topic || 'Pharmacology', ...(lesson.objectives || [])],
     author: {
-      '@type': 'Person',
-      name: 'Dr. Manoj Goyal',
-      jobTitle: 'Professor of Pharmacology',
-      alumniOf: 'Birla Institute of Technology (BIT Mesra)',
+      '@type': 'Organization',
+      name: 'Just Pharmacology',
     },
     publisher: {
       '@type': 'EducationalOrganization',
