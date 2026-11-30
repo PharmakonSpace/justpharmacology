@@ -21,3 +21,27 @@ export function completeLesson(id) {
 export function isComplete(id) {
   return !!getProgress()[id];
 }
+
+// Which chapters of each lesson have been read.
+const SECTIONS_KEY = 'jp_sections_v1';
+
+function allReadSections() {
+  try {
+    return JSON.parse(localStorage.getItem(SECTIONS_KEY) || '{}') || {};
+  } catch {
+    return {};
+  }
+}
+
+export function getReadSections(lessonId) {
+  const saved = allReadSections()[lessonId];
+  return Array.isArray(saved) ? saved : [];
+}
+
+export function saveReadSections(lessonId, ids) {
+  try {
+    localStorage.setItem(SECTIONS_KEY, JSON.stringify({ ...allReadSections(), [lessonId]: ids }));
+  } catch {
+    // Storage can be blocked or full; progress is a convenience only.
+  }
+}

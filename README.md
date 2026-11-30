@@ -102,9 +102,28 @@ Never invent video IDs.
 ## Editing notes
 
 - Pages are in `src/pages/`; extra layout styles are in `src/styles/improvements.css`.
+- Lesson page design is in `src/styles/lesson.css` and `src/components/lessons/`.
 - `npm run build` creates the sitemap, builds the site and writes per-page sharing metadata (`scripts/prerender.js`).
 - Quiz answer positions are shuffled automatically.
 - Attributed quotes and student messages are hidden. See `src/data/tributes.js`.
+
+## Writing lesson text
+
+Write section `content` as plain text. The lesson page lays it out automatically:
+
+| You write | It appears as |
+| --- | --- |
+| `**A. Type A Behaviour Pattern**` on its own line | A subheading with a letter badge |
+| `- item` or `• item` | A bullet list |
+| `1. item` (lines under it belong to it) | Numbered points |
+| `Example:`, `Clinical consideration:`, `Key point:`, `Avoid:`, `Prefer:` on their own line | A labelled note around what follows |
+| `Pharmacon = drug` | A term and its meaning |
+| `Drug → Receptor → Response` | A left-to-right chain |
+| Lines separated by `↓` | A top-to-bottom pathway |
+| A line in quotation marks | A spoken example |
+| `├──` and `└──` lines | A classification tree |
+
+Leave a blank line between paragraphs. The rules are in `src/utils/parseContent.js`.
 
 ## Educational note
 

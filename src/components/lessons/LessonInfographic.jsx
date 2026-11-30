@@ -104,7 +104,7 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
             </span>
           </div>
           <h2 style={{ margin: 0, fontSize: '1.3rem', color: '#0f172a', fontWeight: '800' }}>
-            🖼️ {infographic.title || 'Master Classification: Routes of Drug Administration'}
+            {infographic.title || 'Master Classification: Routes of Drug Administration'}
           </h2>
           {infographic.caption && (
             <p style={{ margin: '6px 0 0', fontSize: '13px', color: '#475569', lineHeight: '1.5' }}>
@@ -283,7 +283,7 @@ export default function LessonInfographic({ infographic, lessonTitle }) {
                 }}
               >
                 <span>
-                  💡 <strong>Study Tip:</strong> Note the 4 parenteral injection angles: Intramuscular (90°), Subcutaneous (45°), Intravenous (25°), and Intradermal (10–15°).
+                  <strong>Study Tip:</strong> Note the 4 parenteral injection angles: Intramuscular (90°), Subcutaneous (45°), Intravenous (25°), and Intradermal (10–15°).
                 </span>
               </div>
             </div>
